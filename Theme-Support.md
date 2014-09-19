@@ -10,4 +10,4 @@ While any theme can be used, the following themes (or collection of themes) use 
 + [Nitrux](http://nitrux.in/)
 + [Numix](https://numixproject.org/)
 
-If you are an icon theme developer and wish to have your theme in the above list just [contact me](mail:joshua.h.fogg@gmail.com) and I'll set you up!
+If you are an icon theme developer and wish to have your theme in the above list just [contact me](mailto:joshua.h.fogg@gmail.com) and I'll set you up!
