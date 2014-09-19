@@ -1,0 +1,1 @@
+Welcome to the hardcode-fixer wiki! This wiki contains some information about the hardcode fixer.
