@@ -3,34 +3,48 @@ This is a complete list of all the applications the fixer currently supports and
 | Application Name | Icon Name | Upstream |
 | :---------------: | :---------------: | :---------------: |
 | 2048 | 2048 | No status |
+| 8BitMMO | steam_icon_250420 | No status |
 | Android Studio | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
 | Aptik | aptik | Fixed as of 1.4 |
 | Ardour | ardour | No status |
+| Ardour 2 | ardour2 | No status |
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
 | Armagetron Advanced | armagetronad | No Status |
 | Bastion | steam_icon_107100 | No status |
+| Beat Hazard | steam_icon_49600 | No status |
+| Beat Hazard 2 | steam_icon_49610 | No status |
+| BitDefender | bitdefender | No status |
+| Calendar Indicator | office-calendar | No status |
+| Cities in Motion 2 | steam_icon_225420 | No status |
+| Crashplan | crashplan | No status |
 | Conky Manager | conky-manager | [Status](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
 | Desura | desura | No Status |
 | Dogecoin QT | dogecoin | No status |
 | DOS Box | dosbox | No Status |
 | Dota 2 | steam_icon_570 | No status |
 | Driver Manager | driver-manager | No status |
+| Dwarfs!? | steam_icon_35480 | No status |
+| Dwarfs?! - F2P | steam_icon_213650 | No status |
 | easyLife | easylife | No status |
 | FadeIn | fadein | No status |
 | FileBot | filebot | No status |
+| Fistful of Frags | steam_icon_265630 | No status |
+| Freedroid RPG | freedroid | No status |
 | Format Junkie | fjt | No status |
+| Garry's Mod | steam_icon_4000 | No status |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
 | GNU Octave | octave | No status |
 | GNOME Weather | gnome-weather | No status |
-| GUVC View | guvcview | No status |
 | GoldenDict | goldendict | No status |
+| GUVC View | guvcview | No status |
 | GPRename | gprename | Fixed as of 20140325 |
 | GNS3 | gns3 | No status |
 | Grisbi | grisbi | No status |
 | Guake | guake | No status |
 | Hipchat | hipchat | No status |
 | Hotline Miami | steam_icon_219150 | No status |
+| HP Lip | hp_logo | No status |
 | HP Printer | printer | [Status](https://bugs.launchpad.net/ubuntu/+source/foo2zjs/+bug/1299552) |
 | Intel Graphics Installer | intel-installer | No status |
 | Intellij IDE | idea | [Status](http://youtrack.jetbrains.com/issue/IDEA-122364) |
@@ -50,9 +64,11 @@ This is a complete list of all the applications the fixer currently supports and
 | My Weather Indicator | indicator-weather | No status |
 | Natural Selection 2 | steam_icon_4920 | No status |
 | Netbeans IDE | netbeans | No status |
+| Netflix | netflix-desktop | No status |
 | Ninja IDE | ninja-ide | No status |
 | Nitro Tasks | nitrotasks | No status |
 | NotifyOSD | notifyconf | No status |
+| Nvidia Settings | nvidia-settings | No status |
 | OmegaT | omegat | No status |
 | PacmanXG | pacmanxg | No status |
 | Pamac (Install) | system-software-install | No status |
@@ -65,20 +81,27 @@ This is a complete list of all the applications the fixer currently supports and
 | Pycharm | pycharm | No status |
 | pyRenamer | pyrenamer | No status |
 | Python ([version]) | python[version] | [Status](http://bugs.python.org/issue21096) |
-| qPDFview | qpdfview | No status |
 | QLE | logoqle2 | No status |
+| qPDFview | qpdfview | No status |
 | Robomongo | robomongo | No status |
 | SmartHitHG | smartgithg | No status |
+| Snapshot | steam_icon_204220 | No status |
 | Springseed | springseed | No status |
 | Starbound | steam_icon_211820 | No status |
+| Steam Skin Manager | steamskinmanager | No status |
 | Synergy | synergy | [Status](http://synergy-foss.org/spit/issues/details/3971/#) |
+| Team Viewer | teamviewer | No status |
+| Terra Terminal Emulator | terra | No status |
 | TimeShift | timeshift | Fixed as of 1.4 |
 | Tomate | tomate | No status |
+| Tor Browser | tor-browser-en | No status |
+| TV-MAXE | tvmaxe | No status |
 | Uberwriter | uberwriter | No status |
 | Valentina Studio | vstudio | No status |
 | Viber | viber | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | X-Diagnose | xdiagnose | No status |
+| Xonotic | xonotic | No status |
 | YouTubeDL GUI | youtube-dlg | No status |
 | Zenmap | zenmap | No status |
 
