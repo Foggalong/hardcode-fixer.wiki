@@ -35,6 +35,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
 | GNU Octave | octave | No status |
+| GNOME Schedule | gnome-schedule | No status |
 | GNOME Weather | gnome-weather | No status |
 | GoldenDict | goldendict | No status |
 | GUVC View | guvcview | No status |
