@@ -16,6 +16,7 @@ This is a complete list of all the applications the fixer currently supports and
 | BitDefender | bitdefender | No status |
 | Calendar Indicator | office-calendar | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
+| ClipGrab | clipgrab | No status |
 | Crashplan | crashplan | No status |
 | Conky Manager | conky-manager | [Status](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
 | Desura | desura | No Status |
