@@ -97,6 +97,7 @@ This is a complete list of all the applications the fixer currently supports and
 | TimeShift | timeshift | Fixed as of 1.4 |
 | Tomate | tomate | No status |
 | Tor Browser | tor-browser-en | No status |
+| Touchpad Indicator | touchpad-indicator | No status |
 | TV-MAXE | tvmaxe | No status |
 | Uberwriter | uberwriter | No status |
 | Valentina Studio | vstudio | No status |
