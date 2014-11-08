@@ -34,6 +34,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Format Junkie | fjt | No status |
 | Garry's Mod | steam_icon_4000 | No status |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
+| Gens/GS | gensgs | No status |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
 | GNU Octave | octave | No status |
 | GNOME Schedule | gnome-schedule | No status |
