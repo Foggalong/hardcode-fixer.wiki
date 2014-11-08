@@ -102,6 +102,7 @@ This is a complete list of all the applications the fixer currently supports and
 | TV-MAXE | tvmaxe | No status |
 | Uberwriter | uberwriter | No status |
 | Valentina Studio | vstudio | No status |
+| Variety | variety | No status |
 | Viber | viber | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | X-Diagnose | xdiagnose | No status |
