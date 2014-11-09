@@ -87,6 +87,7 @@ This is a complete list of all the applications the fixer currently supports and
 | QLE | logoqle2 | No status |
 | qPDFview | qpdfview | No status |
 | Robomongo | robomongo | No status |
+| Sigram | sigram | No status |
 | SmartHitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
 | Springseed | springseed | No status |
