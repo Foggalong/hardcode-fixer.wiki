@@ -37,6 +37,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Gens/GS | gensgs | No status |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
 | GNU Octave | octave | No status |
+| GNOME Split | gnome-split | No status |
 | GNOME Schedule | gnome-schedule | No status |
 | GNOME Weather | gnome-weather | No status |
 | GoldenDict | goldendict | No status |
@@ -44,6 +45,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GPRename | gprename | Fixed as of 20140325 |
 | GNS3 | gns3 | No status |
 | Grisbi | grisbi | No status |
+| GTick | gtick | No status |
 | Guake | guake | No status |
 | Hipchat | hipchat | No status |
 | Hotline Miami | steam_icon_219150 | No status |
