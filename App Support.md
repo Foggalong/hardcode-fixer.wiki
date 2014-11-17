@@ -27,11 +27,13 @@ This is a complete list of all the applications the fixer currently supports and
 | Dwarfs!? | steam_icon_35480 | No status |
 | Dwarfs?! - F2P | steam_icon_213650 | No status |
 | easyLife | easylife | No status |
+| eFax | efax-gtk | No status |
 | FadeIn | fadein | No status |
 | FileBot | filebot | No status |
 | Fistful of Frags | steam_icon_265630 | No status |
 | Freedroid RPG | freedroid | No status |
 | Format Junkie | fjt | No status |
+| Fritzing | fritzing_icon | No status |
 | Garry's Mod | steam_icon_4000 | No status |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
 | Gens/GS | gensgs | No status |
@@ -66,6 +68,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Mint Backup | mintbackup | No status |
 | Mint Software Manager | software-manager | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
+| Multiboot USB | multibootusb | No status |
 | My Weather Indicator | indicator-weather | No status |
 | Natural Selection 2 | steam_icon_4920 | No status |
 | Netbeans IDE | netbeans | No status |
@@ -75,6 +78,7 @@ This is a complete list of all the applications the fixer currently supports and
 | NotifyOSD | notifyconf | No status |
 | Nvidia Settings | nvidia-settings | No status |
 | OmegaT | omegat | No status |
+| openSCAD | openscad | No status |
 | PacmanXG | pacmanxg | No status |
 | Pamac (Install) | system-software-install | No status |
 | Pamac (Update) | system-software-update | No status |
@@ -86,6 +90,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Pycharm | pycharm | No status |
 | pyRenamer | pyrenamer | No status |
 | Python ([version]) | python[version] | [Status](http://bugs.python.org/issue21096) |
+| QGifer | qgifer | No status |
 | QLE | logoqle2 | No status |
 | qPDFview | qpdfview | No status |
 | Robomongo | robomongo | No status |
@@ -97,6 +102,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Steam Skin Manager | steamskinmanager | No status |
 | Synergy | synergy | [Status](http://synergy-foss.org/spit/issues/details/3971/#) |
 | Team Viewer | teamviewer | No status |
+| Telegram | telegram | No status |
 | Terra Terminal Emulator | terra | No status |
 | TimeShift | timeshift | Fixed as of 1.4 |
 | Tomate | tomate | No status |
@@ -110,6 +116,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | X-Diagnose | xdiagnose | No status |
 | Xonotic | xonotic | No status |
+| YATE | yate | No status |
 | YouTubeDL GUI | youtube-dlg | No status |
 | Zenmap | zenmap | No status |
 
