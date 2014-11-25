@@ -35,3 +35,12 @@ Decided it would be better to add features and fix all known bugs before release
 * Unfixing now implemented (known issues)
 * Removed Herobrine
 
+### [v0.5.1](https://github.com/Foggalong/hardcode-fixer/tree/576219f)
++ Fixed broken unfixing mode
++ Restructured theme support lists
++ Added all four Numix icon themes
++ Added Nitrux support for all four icon themes
++ Added three new supported applications
+
+### [v0.5.2](https://github.com/Foggalong/hardcode-fixer/tree/f72e358)
++ Added support documentation for elementary XFCE
