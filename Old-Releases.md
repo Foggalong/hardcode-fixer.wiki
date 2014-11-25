@@ -57,3 +57,23 @@ Or "reverting" as we're supposed to call it.
 
 * Fixed problem with TimeShift
 * Fixed problem with reverting launchers
+
+### [v0.7](https://github.com/Foggalong/hardcode-fixer/tree/434ef91)
++ Added local mode that doesn't need root
++ Added local revert mode that doesn't need root
++ Update documentation
+
+### [v0.7.1](https://github.com/Foggalong/hardcode-fixer/tree/93f74fa)
++ Added run log
++ Added smart reversion - knows whether it needs to be local or global
++ Added GNOME Weather (Arch)
+
+### [v0.7.2](https://github.com/Foggalong/hardcode-fixer/tree/882937f)
++ Added support documentation for KotusWorks
++ Name not necessarily unique so switched to $launcher
++ Supported parallel Steam and non-Steam local launchers
+
+### [v0.7.3](https://github.com/Foggalong/hardcode-fixer/tree/882937f)
++ Fixed a lot of the problems we were having with permissions
+- Permission problems still exist though, specifically with Arch users
+- To 1337 for us
