@@ -14,3 +14,24 @@ Improvement on readability courtesy of Phantom94.
 + Improved functionality
 + Improved efficiency
 + Doesn't currently work
+
+### [v0.3.1](https://github.com/Foggalong/hardcode-fixer/tree/c678836)
+Everything is ready now. The script has been completely rewritten in bash, tidied and cleaned and checked for all the currently supported applications. All the documentation has been updated and now it's ready to go! This is the last pre-release version and all that stands between this and a full release is having all the .desktop files verified and a final round of bug checking.
+
+### [v0.4](https://github.com/Foggalong/hardcode-fixer/tree/30aadb4)
+Decided it would be better to add features and fix all known bugs before release. Thanks to Tom van der Lee and for their brilliant help with this release.
+
+* Added more support
+* Bash standards compliance
+* Existence checks on data files & directory 
+* Checks wget is installed
+* Added proper flag support
+* Added helpful help page
+* Fixed root privileges being needed unnecessarily
+* Code clean up
+* Place holder "unfix" mode
+
+### [v0.5](https://github.com/Foggalong/hardcode-fixer/tree/5e10422)
+* Unfixing now implemented (known issues)
+* Removed Herobrine
+
