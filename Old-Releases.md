@@ -44,3 +44,16 @@ Decided it would be better to add features and fix all known bugs before release
 
 ### [v0.5.2](https://github.com/Foggalong/hardcode-fixer/tree/f72e358)
 + Added support documentation for elementary XFCE
+
+### [v0.6](https://github.com/Foggalong/hardcode-fixer/tree/2cb28ff)
++ Fixed the beast - #15. May it never return.
++ Stopped launcher changing unnecessary parts of the icon line
++ Switched "unfix" for "revert"
++ Spelling and grammatical fixes
++ Laid path for Isis and KotusWorks support
+
+### [v0.6.1](https://github.com/Foggalong/hardcode-fixer/tree/f3fad40)
+Or "reverting" as we're supposed to call it.
+
+* Fixed problem with TimeShift
+* Fixed problem with reverting launchers
