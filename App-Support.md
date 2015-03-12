@@ -4,73 +4,100 @@ This is a complete list of all the applications the fixer currently supports and
 | :---------------: | :---------------: | :---------------: |
 | 2048 | 2048 | No status |
 | 8BitMMO | steam_icon_250420 | No status |
+| Aard Dictionary | aarddict | No status |
 | Android Studio | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
 | Aptik | aptik | Fixed as of 1.4 |
 | Ardour | ardour | No status |
-| Ardour 2 | ardour2 | No status |
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
-| Armagetron Advanced | armagetronad | No Status |
+| Armagetron Advanced | armagetronad | No status |
+| AstroMenace | astromenace | No status |
 | Bastion | steam_icon_107100 | No status |
 | Beat Hazard | steam_icon_49600 | No status |
 | Beat Hazard 2 | steam_icon_49610 | No status |
 | BitDefender | bitdefender | No status |
+| Bygfoot Football Manager | bygfoot | No status |
 | Calendar Indicator | office-calendar | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
 | ClipGrab | clipgrab | No status |
-| Crashplan | crashplan | No status |
+| Codelite | codelite | No status |
 | Conky Manager | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
-| Desura | desura | No Status |
+| Crashplan | crashplan | No status |
+| Desura | desura | No status |
+| Docear | docear | No status |
 | Dogecoin QT | dogecoin | No status |
-| DOS Box | dosbox | No Status |
+| DOS Box | dosbox | No status |
 | Dota 2 | steam_icon_570 | No status |
 | Driver Manager | driver-manager | No status |
 | Dwarfs!? | steam_icon_35480 | No status |
 | Dwarfs?! - F2P | steam_icon_213650 | No status |
 | easyLife | easylife | No status |
 | eFax | efax-gtk | No status |
+| Electrum | electrum | No status |
+| Emacs | emacs | No status |
 | FadeIn | fadein | No status |
-| FileBot | filebot | No status |
+| FCEUX | fceux | No status |
 | Fistful of Frags | steam_icon_265630 | No status |
-| Freedroid RPG | freedroid | No status |
+| FileBot | filebot | No status |
+| FlightGear Launcher | flightgear | No status |
+| FMIT | fmit | No status |
 | Format Junkie | fjt | No status |
+| Fotoxx | fotoxx | No status |
+| FreeCAD | freecad | No status |
+| FreeCol | freecol | No status |
+| Freedroid RPG | freedroid | No status |
 | Fritzing | fritzing_icon | No status |
+| GanttProject | ganttproject | No status |
 | Garry's Mod | steam_icon_4000 | No status |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
-| Gens/GS | gensgs | No status |
+| GdMap | gdmap_icon | No status |
+| Gens GS | gensgs | No status |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
+| git-cola | git-cola | No status |
+| Gmsh | gmsh | No status |
 | GNU Octave | octave | No status |
-| GNOME Split | gnome-split | No status |
 | GNOME Schedule | gnome-schedule | No status |
+| GNOME Split | gnome-split | No status |
+| GNOME Wave Cleaner | gwc | No status |
 | GNOME Weather | gnome-weather | No status |
+| GNOME Weather (Arch) | gnome-weather | No status |
 | GoldenDict | goldendict | No status |
-| GUVC View | guvcview | No status |
+| GPixPod | GPixPod_icon | No status |
 | GPRename | gprename | Fixed as of 20140325 |
 | GNS3 | gns3 | No status |
 | Grisbi | grisbi | No status |
 | GTick | gtick | No status |
 | Guake | guake | No status |
+| GUVC View | guvcview | No status |
+| Hardinfo | hardinfo | No status |
 | Hipchat | hipchat | No status |
 | Hotline Miami | steam_icon_219150 | No status |
 | HP Lip | hp_logo | No status |
 | HP Printer | printer | [Status](https://bugs.launchpad.net/ubuntu/+source/foo2zjs/+bug/1299552) |
+| I-Nex | i-nex-128 | No status |
 | Intel Graphics Installer | intel-installer | No status |
-| Intellij IDE | idea | [Status](http://youtrack.jetbrains.com/issue/IDEA-122364) |
+| Intellij IDE | idea | [Status](https://youtrack.jetbrains.com/issue/IDEA-122364) |
 | Kerbal Space Program | steam_icon_220200 | No status |
 | Klavaro | klavaro | No status |
 | Left 4 Dead 2 | steam_icon_550 | No status |
 | Left 4 Dead 2 (beta) | steam_icon_223530 | No status |
 | Lightworks | lightworks | No status |
+| Lingot | lingot-icon | No status |
+| Linphone | linphone | No status |
 | LinSSID | linssid | No status |
 | Little Inferno | steam_icon_221260 | No status |
+| Ltris | ltris | No status |
 | Lucky Backup | luckybackup | No status |
+| Lucky Backup (KDE) | luckybackup | No status |
+| Lucky Backup (GNOME) | luckybackup | No status |
 | MailNag | mailnag | No status |
 | Master PDF Editor | master-pdf-editor | No status |
 | Mint Audio Tag | audio-tag-tool | No status |
 | Mint Backup | mintbackup | No status |
 | Mint Software Manager | software-manager | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
-| Multiboot USB | multibootusb | No status |
+| MultiBootUSB | multibootusb | No status |
 | My Weather Indicator | indicator-weather | No status |
+| My Weather Indicator (extras) | indicator-weather | No status |
 | Natural Selection 2 | steam_icon_4920 | No status |
 | Netbeans IDE | netbeans | No status |
 | Netflix | netflix-desktop | No status |
@@ -78,11 +105,12 @@ This is a complete list of all the applications the fixer currently supports and
 | Nitro Tasks | nitrotasks | No status |
 | NotifyOSD | notifyconf | No status |
 | Nvidia Settings | nvidia-settings | No status |
-| OmegaT | omegat | No status |
 | openSCAD | openscad | No status |
+| OmegaT | omegat | No status |
 | PacmanXG | pacmanxg | No status |
 | Pamac (Install) | system-software-install | No status |
 | Pamac (Update) | system-software-update | No status |
+| PDFsam | pdfsam | No status |
 | Pencil | pencil | No status |
 | pgAdmin3 | pgAdmin3 | No status |
 | pgModeler | pgmodeler | [Status](https://github.com/pgmodeler/pgmodeler/issues/441) |
@@ -90,18 +118,28 @@ This is a complete list of all the applications the fixer currently supports and
 | Prison Architect | steam_icon_233450 | No status |
 | Pycharm | pycharm | No status |
 | pyRenamer | pyrenamer | No status |
-| Python ([version]) | python[version] | [Status](http://bugs.python.org/issue21096) |
+| Python | python | [Status](http://bugs.python.org/issue21096) |
 | QGifer | qgifer | No status |
 | QLE | logoqle2 | No status |
 | qPDFview | qpdfview | No status |
+| R | rlogo_icon | No status |
+| Reditr | reditr | No status |
 | Robomongo | robomongo | No status |
+| Scilab | scilab | No status |
+| Scilab CLI | scilab | No status |
+| Scilab adv CLI | scilab | No status |
+| Shank | steam_icon_6120 | No status |
+| Shank 2 | steam_icon_6130 | No status |
 | Sigram | sigram | No status |
 | SmartHitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
 | Springseed | springseed | No status |
+| SQLiteBrowser | sqlitebrowser | No status |
 | Starbound | steam_icon_211820 | No status |
 | Steam Skin Manager | steamskinmanager | No status |
-| Synergy | synergy | [Status](http://synergy-foss.org/spit/issues/details/3971/#) |
+| SuperTuxKart | supertuxkart | No status |
+| Syncthing-GTK | syncthing-gtk | No status |
+| Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
 | Team Viewer | teamviewer | No status |
 | Telegram | telegram | No status |
 | Terra Terminal Emulator | terra | No status |
@@ -109,16 +147,23 @@ This is a complete list of all the applications the fixer currently supports and
 | Tomate | tomate | No status |
 | Tor Browser | tor-browser-en | No status |
 | Touchpad Indicator | touchpad-indicator | No status |
+| Trelby | trelby | No status |
 | TV-MAXE | tvmaxe | No status |
-| Uberwriter | uberwriter | No status |
+| UberWriter | uberwriter | No status |
+| Ubuntu Web Browser | webbrowser-app | No status |
+| Unison-GTK | unison-gtk | No status |
 | Valentina Studio | vstudio | No status |
 | Variety | variety | [Status](https://bugs.launchpad.net/variety/+bug/1388382) |
 | Viber | viber | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
+| wxMaxima | wxmaxima | No status |
 | X-Diagnose | xdiagnose | No status |
+| Xjump | xjump-icon | No status |
+| Xmind | xmind | No status |
 | Xonotic | xonotic | No status |
 | YATE | yate | No status |
 | YouTubeDL GUI | youtube-dlg | No status |
 | Zenmap | zenmap | No status |
+| Zenmap (root) | zenmap | No status |
 
 1 - Desura uses user generated launchers so cannot be changed.
