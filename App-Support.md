@@ -60,6 +60,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Left 4 Dead 2 | steam_icon_550 | No status |
 | Left 4 Dead 2 (beta) | steam_icon_223530 | No status |
 | Lightworks | lightworks | No status |
+| LinSSID | linssid | No status |
 | Little Inferno | steam_icon_221260 | No status |
 | Lucky Backup | luckybackup | No status |
 | MailNag | mailnag | No status |
