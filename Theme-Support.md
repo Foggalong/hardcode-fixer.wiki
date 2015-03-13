@@ -9,5 +9,6 @@ While any theme can be used, the following themes (or collection of themes) use 
 + [Moka](http://mokaproject.com/)
 + [Nitrux](http://nitrux.in/)
 + [Numix](https://numixproject.org/)
++ [Ozon](https://github.com/ozonos/ozon-icon-theme)
 
 If you are an icon theme developer and wish to have your theme in the above list just [contact me](mailto:joshua.h.fogg@gmail.com) and I'll set you up!
