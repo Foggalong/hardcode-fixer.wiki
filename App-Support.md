@@ -104,7 +104,9 @@ This is a complete list of all the applications the fixer currently supports and
 | Ninja IDE | ninja-ide | No status |
 | Nitro Tasks | nitrotasks | No status |
 | NotifyOSD | notifyconf | No status |
+| Nsight Eclipse Edition | nsight | No status |
 | Nvidia Settings | nvidia-settings | No status |
+| NVIDIA Visual Profiler | nvvp | No status |
 | openSCAD | openscad | No status |
 | OmegaT | omegat | No status |
 | PacmanXG | pacmanxg | No status |
@@ -130,6 +132,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Scilab adv CLI | scilab | No status |
 | Shank | steam_icon_6120 | No status |
 | Shank 2 | steam_icon_6130 | No status |
+| Sid Meier's Civilization V | steam_icon_8930 | No status |
 | Sigram | sigram | No status |
 | SmartHitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
