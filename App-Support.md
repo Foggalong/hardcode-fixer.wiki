@@ -6,6 +6,7 @@ This is a complete list of all the applications the fixer currently supports and
 | 8BitMMO | steam_icon_250420 | No status |
 | Aard Dictionary | aarddict | No status |
 | Android Studio | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
+| Anna - Extended Edition | steam_icon_217690 | No status |
 | Aptik | aptik | Fixed as of 1.4 |
 | Ardour | ardour | No status |
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
@@ -61,6 +62,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GNOME Weather | gnome-weather | No status |
 | GNOME Weather (Arch) | gnome-weather | No status |
 | GoldenDict | goldendict | No status |
+| Gone Home | steam_icon_232430 | No status |
 | GPixPod | GPixPod_icon | No status |
 | GPRename | gprename | Fixed as of 20140325 |
 | GNS3 | gns3 | No status |
@@ -73,9 +75,11 @@ This is a complete list of all the applications the fixer currently supports and
 | Hotline Miami | steam_icon_219150 | No status |
 | HP Lip | hp_logo | No status |
 | HP Printer | printer | [Status](https://bugs.launchpad.net/ubuntu/+source/foo2zjs/+bug/1299552) |
+| HTTraQt | httraqt | No status |
 | I-Nex | i-nex-128 | No status |
 | Intel Graphics Installer | intel-installer | No status |
 | Intellij IDE | idea | [Status](https://youtrack.jetbrains.com/issue/IDEA-122364) |
+| Jitsi | jitsi | No status |
 | Kerbal Space Program | steam_icon_220200 | No status |
 | Klavaro | klavaro | No status |
 | Left 4 Dead 2 | steam_icon_550 | No status |
@@ -96,6 +100,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Mint Software Manager | software-manager | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
 | MultiBootUSB | multibootusb | No status |
+| Mundus | mundus | No status |
 | My Weather Indicator | indicator-weather | No status |
 | My Weather Indicator (extras) | indicator-weather | No status |
 | Natural Selection 2 | steam_icon_4920 | No status |
@@ -114,9 +119,13 @@ This is a complete list of all the applications the fixer currently supports and
 | Pamac (Update) | system-software-update | No status |
 | PDFsam | pdfsam | No status |
 | Pencil | pencil | No status |
+| Penumbra: Black Plague | steam_icon_22120
+| Penumbra: Overture | steam_icon_22180 | No status |
+| Penumbra: Requiem | steam_icon_22140 | No status |
 | pgAdmin3 | pgAdmin3 | No status |
 | pgModeler | pgmodeler | [Status](https://github.com/pgmodeler/pgmodeler/issues/441) |
 | PHP Storm | phpstorm | No status |
+| Pomidor | pomidor | No status |
 | Prison Architect | steam_icon_233450 | No status |
 | Pycharm | pycharm | No status |
 | pyRenamer | pyrenamer | No status |
@@ -130,6 +139,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Scilab | scilab | No status |
 | Scilab CLI | scilab | No status |
 | Scilab adv CLI | scilab | No status |
+| Scribus | scribus | No status |
 | Shank | steam_icon_6120 | No status |
 | Shank 2 | steam_icon_6130 | No status |
 | Sid Meier's Civilization V | steam_icon_8930 | No status |
@@ -140,6 +150,7 @@ This is a complete list of all the applications the fixer currently supports and
 | SQLiteBrowser | sqlitebrowser | No status |
 | Starbound | steam_icon_211820 | No status |
 | Steam Skin Manager | steamskinmanager | No status |
+| Streamtuner 2 | streamtuner2 | No status |
 | SuperTuxKart | supertuxkart | No status |
 | Syncthing-GTK | syncthing-gtk | No status |
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
