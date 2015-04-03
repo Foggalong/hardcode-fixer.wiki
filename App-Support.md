@@ -82,6 +82,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Jitsi | jitsi | No status |
 | Kerbal Space Program | steam_icon_220200 | No status |
 | Klavaro | klavaro | No status |
+| Komodo Edit | komodo | No status |
 | Left 4 Dead 2 | steam_icon_550 | No status |
 | Left 4 Dead 2 (beta) | steam_icon_223530 | No status |
 | Lightworks | lightworks | No status |
@@ -146,6 +147,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Sigram | sigram | No status |
 | SmartHitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
+| SportsTracker | sportstracker | No status |
 | Springseed | springseed | No status |
 | SQLiteBrowser | sqlitebrowser | No status |
 | Starbound | steam_icon_211820 | No status |
