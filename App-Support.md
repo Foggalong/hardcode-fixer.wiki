@@ -23,7 +23,9 @@ This is a complete list of all the applications the fixer currently supports and
 | Codelite | codelite | No status |
 | Conky Manager | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
 | Crashplan | crashplan | No status |
+| Cura | cura | No status |
 | Desura | desura | No status |
+| diffpdf | diffpdf | No status |
 | Docear | docear | No status |
 | Dogecoin QT | dogecoin | No status |
 | DOS Box | dosbox | No status |
@@ -83,6 +85,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Kerbal Space Program | steam_icon_220200 | No status |
 | Klavaro | klavaro | No status |
 | Komodo Edit | komodo | No status |
+| LaTeXDraw | latexdraw | No status |
 | Left 4 Dead 2 | steam_icon_550 | No status |
 | Left 4 Dead 2 (beta) | steam_icon_223530 | No status |
 | Lightworks | lightworks | No status |
@@ -114,6 +117,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Nvidia Settings | nvidia-settings | No status |
 | NVIDIA Visual Profiler | nvvp | No status |
 | openSCAD | openscad | No status |
+| Opensong | opensong | No status |
 | OmegaT | omegat | No status |
 | PacmanXG | pacmanxg | No status |
 | Pamac (Install) | system-software-install | No status |
@@ -137,14 +141,17 @@ This is a complete list of all the applications the fixer currently supports and
 | R | rlogo_icon | No status |
 | Reditr | reditr | No status |
 | Robomongo | robomongo | No status |
+| Scid | scid | No status |
 | Scilab | scilab | No status |
 | Scilab CLI | scilab | No status |
 | Scilab adv CLI | scilab | No status |
 | Scribus | scribus | No status |
+| SelekTOR | selektoricon | No status |
 | Shank | steam_icon_6120 | No status |
 | Shank 2 | steam_icon_6130 | No status |
 | Sid Meier's Civilization V | steam_icon_8930 | No status |
 | Sigram | sigram | No status |
+| Slingscold | slingscold | No status |
 | SmartHitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
 | SportsTracker | sportstracker | No status |
@@ -154,6 +161,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Steam Skin Manager | steamskinmanager | No status |
 | Streamtuner 2 | streamtuner2 | No status |
 | SuperTuxKart | supertuxkart | No status |
+| SVG Cleaner | svgcleaner | No status |
 | Syncthing-GTK | syncthing-gtk | No status |
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
 | Team Viewer | teamviewer | No status |
