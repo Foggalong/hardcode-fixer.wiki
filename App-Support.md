@@ -49,14 +49,17 @@ This is a complete list of all the applications the fixer currently supports and
 | FreeCol | freecol | No status |
 | Freedroid RPG | freedroid | No status |
 | Fritzing | fritzing_icon | No status |
+| Gambit Chess | gambitchess | No status |
 | GanttProject | ganttproject | No status |
 | Garry's Mod | steam_icon_4000 | No status |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
 | GdMap | gdmap_icon | No status |
 | Gens GS | gensgs | No status |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
+| gFTP | gftp | No status |
 | git-cola | git-cola | No status |
 | Gmsh | gmsh | No status |
+| GNUbik | gnubik | No status |
 | GNU Octave | octave | No status |
 | GNOME Schedule | gnome-schedule | No status |
 | GNOME Split | gnome-split | No status |
@@ -69,6 +72,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GPRename | gprename | Fixed as of 20140325 |
 | GNS3 | gns3 | No status |
 | Grisbi | grisbi | No status |
+| Gsopcast | gsopcast | No status |
 | GTick | gtick | No status |
 | Guake | guake | No status |
 | GUVC View | guvcview | No status |
@@ -116,6 +120,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Nsight Eclipse Edition | nsight | No status |
 | Nvidia Settings | nvidia-settings | No status |
 | NVIDIA Visual Profiler | nvvp | No status |
+| OCRFeeder | ocrfeeder | No status |
 | openSCAD | openscad | No status |
 | Opensong | opensong | No status |
 | OmegaT | omegat | No status |
@@ -140,6 +145,7 @@ This is a complete list of all the applications the fixer currently supports and
 | qPDFview | qpdfview | No status |
 | R | rlogo_icon | No status |
 | Reditr | reditr | No status |
+| Remarkable | remarkable | No status |
 | Robomongo | robomongo | No status |
 | Scid | scid | No status |
 | Scilab | scilab | No status |
@@ -179,6 +185,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Valentina Studio | vstudio | No status |
 | Variety | variety | [Status](https://bugs.launchpad.net/variety/+bug/1388382) |
 | Viber | viber | No status |
+| Widelands | widelands | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | wxMaxima | wxmaxima | No status |
 | X-Diagnose | xdiagnose | No status |
