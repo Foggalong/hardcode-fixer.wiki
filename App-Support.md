@@ -30,6 +30,8 @@ This is a complete list of all the applications the fixer currently supports and
 | Dogecoin QT | dogecoin | No status |
 | DOS Box | dosbox | No status |
 | Dota 2 | steam_icon_570 | No status |
+| dreamchess | dreamchess | No status |
+| Dr. Geo | drgeo | No status |
 | Driver Manager | driver-manager | No status |
 | Dwarfs!? | steam_icon_35480 | No status |
 | Dwarfs?! - F2P | steam_icon_213650 | No status |
@@ -53,6 +55,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GanttProject | ganttproject | No status |
 | Garry's Mod | steam_icon_4000 | No status |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
+| Gdiskdump | gdiskdump | No status |
 | GdMap | gdmap_icon | No status |
 | Gens GS | gensgs | No status |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
@@ -72,6 +75,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GPRename | gprename | Fixed as of 20140325 |
 | GNS3 | gns3 | No status |
 | Grisbi | grisbi | No status |
+| Grsync | grsync | No status |
 | Gsopcast | gsopcast | No status |
 | GTick | gtick | No status |
 | Guake | guake | No status |
@@ -151,6 +155,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Scilab | scilab | No status |
 | Scilab CLI | scilab | No status |
 | Scilab adv CLI | scilab | No status |
+| ScreenRuler | screenruler | No status |
 | Scribus | scribus | No status |
 | SelekTOR | selektoricon | No status |
 | Shank | steam_icon_6120 | No status |
@@ -181,6 +186,7 @@ This is a complete list of all the applications the fixer currently supports and
 | TV-MAXE | tvmaxe | No status |
 | UberWriter | uberwriter | No status |
 | Ubuntu Web Browser | webbrowser-app | No status |
+| Unison | unison | No status |
 | Unison-GTK | unison-gtk | No status |
 | Valentina Studio | vstudio | No status |
 | Variety | variety | [Status](https://bugs.launchpad.net/variety/+bug/1388382) |
