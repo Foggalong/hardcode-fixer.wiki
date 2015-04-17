@@ -107,7 +107,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Lucky Backup (GNOME) | luckybackup | No status |
 | MailNag | mailnag | No status |
 | Master PDF Editor | master-pdf-editor | No status |
-| MediaElch | mediaelch | No status |
+| MediaElch | mediaelch | [Status](http://community.kvibes.de/topic/show/mediaelch-icon-launcher) |
 | Mint Audio Tag | audio-tag-tool | No status |
 | Mint Backup | mintbackup | No status |
 | Mint Software Manager | software-manager | No status |
