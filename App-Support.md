@@ -151,6 +151,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Reditr | reditr | No status |
 | Remarkable | remarkable | No status |
 | Robomongo | robomongo | No status |
+| RubyMine | rubymine | No status |
 | Scid | scid | No status |
 | Scilab | scilab | No status |
 | Scilab CLI | scilab | No status |
