@@ -62,18 +62,19 @@ This is a complete list of all the applications the fixer currently supports and
 | gFTP | gftp | No status |
 | git-cola | git-cola | No status |
 | Gmsh | gmsh | No status |
-| GNUbik | gnubik | No status |
-| GNU Octave | octave | No status |
 | GNOME Schedule | gnome-schedule | No status |
 | GNOME Split | gnome-split | No status |
 | GNOME Wave Cleaner | gwc | No status |
 | GNOME Weather | gnome-weather | No status |
 | GNOME Weather (Arch) | gnome-weather | No status |
+| GNS3 | gns3 | No status |
+| GNUbik | gnubik | No status |
+| GNU Octave | octave | No status |
 | GoldenDict | goldendict | No status |
 | Gone Home | steam_icon_232430 | No status |
 | GPixPod | GPixPod_icon | No status |
 | GPRename | gprename | Fixed as of 20140325 |
-| GNS3 | gns3 | No status |
+| GpsPrune | gpsprune | No status |
 | Grisbi | grisbi | No status |
 | Grsync | grsync | No status |
 | Gsopcast | gsopcast | No status |
@@ -87,6 +88,7 @@ This is a complete list of all the applications the fixer currently supports and
 | HP Printer | printer | [Status](https://bugs.launchpad.net/ubuntu/+source/foo2zjs/+bug/1299552) |
 | HTTraQt | httraqt | No status |
 | I-Nex | i-nex-128 | No status |
+| IDLE | python-idle | No status |
 | Intel Graphics Installer | intel-installer | No status |
 | Intellij IDE | idea | [Status](https://youtrack.jetbrains.com/issue/IDEA-122364) |
 | Jitsi | jitsi | No status |
@@ -97,6 +99,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Left 4 Dead 2 | steam_icon_550 | No status |
 | Left 4 Dead 2 (beta) | steam_icon_223530 | No status |
 | Lightworks | lightworks | No status |
+| Lincity-NG | lincity-ng | No status |
 | Lingot | lingot-icon | No status |
 | Linphone | linphone | No status |
 | LinSSID | linssid | No status |
@@ -106,6 +109,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Lucky Backup (KDE) | luckybackup | No status |
 | Lucky Backup (GNOME) | luckybackup | No status |
 | MailNag | mailnag | No status |
+| Mandelbulber | mandelbulber | No status |
 | Master PDF Editor | master-pdf-editor | No status |
 | MediaElch | mediaelch | [Status](http://community.kvibes.de/topic/show/mediaelch-icon-launcher) |
 | Mint Audio Tag | audio-tag-tool | No status |
@@ -148,6 +152,7 @@ This is a complete list of all the applications the fixer currently supports and
 | QGifer | qgifer | No status |
 | QLE | logoqle2 | No status |
 | qPDFview | qpdfview | No status |
+| Qucs | qucs | No status |
 | R | rlogo_icon | No status |
 | Reditr | reditr | No status |
 | Remarkable | remarkable | No status |
