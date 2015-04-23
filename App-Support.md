@@ -11,6 +11,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Ardour | ardour | No status |
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
 | Armagetron Advanced | armagetronad | No status |
+| Arronax | arronax | No status |
 | AstroMenace | astromenace | No status |
 | Bastion | steam_icon_107100 | No status |
 | Beat Hazard | steam_icon_49600 | No status |
