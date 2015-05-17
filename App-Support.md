@@ -140,6 +140,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Pamac (Install) | system-software-install | No status |
 | Pamac (Update) | system-software-update | No status |
 | Parano | parano | No status |
+| Pasaffe | pasaffe | No status | 
 | PDFsam | pdfsam | No status |
 | Pencil | pencil | No status |
 | Penumbra: Black Plague | steam_icon_22120
