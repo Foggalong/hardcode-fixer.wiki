@@ -26,6 +26,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Conky Manager | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
 | Crashplan | crashplan | No status |
 | Cura | cura | No status |
+| Cyclograph | cyclograph | No status |
 | Desura | desura | No status |
 | diffpdf | diffpdf | No status |
 | Docear | docear | No status |
