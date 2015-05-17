@@ -17,6 +17,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Beat Hazard | steam_icon_49600 | No status |
 | Beat Hazard 2 | steam_icon_49610 | No status |
 | BitDefender | bitdefender | No status |
+| Blam | blam | No status |
 | Bygfoot Football Manager | bygfoot | No status |
 | Calendar Indicator | office-calendar | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
@@ -137,6 +138,7 @@ This is a complete list of all the applications the fixer currently supports and
 | PacmanXG | pacmanxg | No status |
 | Pamac (Install) | system-software-install | No status |
 | Pamac (Update) | system-software-update | No status |
+| Parano | parano | No status |
 | PDFsam | pdfsam | No status |
 | Pencil | pencil | No status |
 | Penumbra: Black Plague | steam_icon_22120
