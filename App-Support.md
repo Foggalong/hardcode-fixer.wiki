@@ -154,6 +154,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Pycharm | pycharm | No status |
 | pyRenamer | pyrenamer | No status |
 | Python | python | [Status](http://bugs.python.org/issue21096) |
+| QCAD | qcad_icon | No status |
 | QGifer | qgifer | No status |
 | QLE | logoqle2 | No status |
 | qPDFview | qpdfview | No status |
