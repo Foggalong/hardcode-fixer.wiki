@@ -8,6 +8,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Android Studio | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
 | Anna - Extended Edition | steam_icon_217690 | No status |
 | Aptik | aptik | Fixed as of 1.4 |
+| APX | apx | No status |
 | Ardour | ardour | No status |
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
 | Armagetron Advanced | armagetronad | No status |
@@ -16,6 +17,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Bastion | steam_icon_107100 | No status |
 | Beat Hazard | steam_icon_49600 | No status |
 | Beat Hazard 2 | steam_icon_49610 | No status |
+| Bibfilex | bibfilex | No status |
 | BitDefender | bitdefender | No status |
 | Blam | blam | No status |
 | Bygfoot Football Manager | bygfoot | No status |
@@ -136,6 +138,7 @@ This is a complete list of all the applications the fixer currently supports and
 | openSCAD | openscad | No status |
 | Opensong | opensong | No status |
 | OmegaT | omegat | No status |
+| oStorybook | ostorybook | No status |
 | PacmanXG | pacmanxg | No status |
 | Pamac (Install) | system-software-install | No status |
 | Pamac (Update) | system-software-update | No status |
