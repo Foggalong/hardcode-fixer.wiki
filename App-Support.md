@@ -84,6 +84,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Grsync | grsync | No status |
 | Gsopcast | gsopcast | No status |
 | GTick | gtick | No status |
+| GTimeLog | gtimelog | No status |
 | Guake | guake | No status |
 | GUVC View | guvcview | No status |
 | Hardinfo | hardinfo | No status |
