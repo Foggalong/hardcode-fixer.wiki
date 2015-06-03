@@ -148,7 +148,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Pasaffe | pasaffe | No status | 
 | PDFsam | pdfsam | No status |
 | Pencil | pencil | No status |
-| Penumbra: Black Plague | steam_icon_22120
+| Penumbra: Black Plague | steam_icon_22120 | No status |
 | Penumbra: Overture | steam_icon_22180 | No status |
 | Penumbra: Requiem | steam_icon_22140 | No status |
 | pgAdmin3 | pgAdmin3 | No status |
