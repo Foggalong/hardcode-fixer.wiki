@@ -80,6 +80,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GPixPod | GPixPod_icon | No status |
 | GPRename | gprename | Fixed as of 20140325 |
 | GpsPrune | gpsprune | No status |
+| GRASS GIS | grass | No status |
 | Grisbi | grisbi | No status |
 | Grsync | grsync | No status |
 | Gsopcast | gsopcast | No status |
