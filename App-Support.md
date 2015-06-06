@@ -122,6 +122,7 @@ This is a complete list of all the applications the fixer currently supports and
 | MediaElch | mediaelch | [Status](http://community.kvibes.de/topic/show/mediaelch-icon-launcher) |
 | Mint Audio Tag | audio-tag-tool | No status |
 | Mint Backup | mintbackup | No status |
+| Mint Drivers | driver-manager | No status |
 | Mint Software Manager | software-manager | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
 | MultiBootUSB | multibootusb | No status |
