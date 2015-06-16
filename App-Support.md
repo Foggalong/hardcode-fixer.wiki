@@ -123,7 +123,11 @@ This is a complete list of all the applications the fixer currently supports and
 | Mint Audio Tag | audio-tag-tool | No status |
 | Mint Backup | mintbackup | No status |
 | Mint Drivers | driver-manager | No status |
+| Mint Nanny | mintNanny | No status |
 | Mint Software Manager | software-manager | No status |
+| Mint Software Sources | software-sources | No status |
+| Mint Update Manager | mintUpdate | No status |
+| Mint Upload Manager | mintUpload | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
 | MultiBootUSB | multibootusb | No status |
 | Mundus | mundus | No status |
