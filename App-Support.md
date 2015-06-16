@@ -96,6 +96,7 @@ This is a complete list of all the applications the fixer currently supports and
 | HTTraQt | httraqt | No status |
 | I-Nex | i-nex-128 | No status |
 | IDLE | python-idle | No status |
+| Image Magick | imagemagick | No status |
 | Intel Graphics Installer | intel-installer | No status |
 | Intellij IDE | idea | [Status](https://youtrack.jetbrains.com/issue/IDEA-122364) |
 | Jitsi | jitsi | No status |
