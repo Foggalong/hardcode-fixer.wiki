@@ -60,6 +60,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GanttProject | ganttproject | No status |
 | Garry's Mod | steam_icon_4000 | No status |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
+| GDebi | gdebi | No status |
 | Gdiskdump | gdiskdump | No status |
 | GdMap | gdmap_icon | No status |
 | Gens GS | gensgs | No status |
