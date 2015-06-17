@@ -91,6 +91,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Hardinfo | hardinfo | No status |
 | Hipchat | hipchat | No status |
 | Hotline Miami | steam_icon_219150 | No status |
+| HotShots | hotshots | No status |
 | HP Lip | hp_logo | No status |
 | HP Printer | printer | [Status](https://bugs.launchpad.net/ubuntu/+source/foo2zjs/+bug/1299552) |
 | HTTraQt | httraqt | No status |
