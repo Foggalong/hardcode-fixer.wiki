@@ -165,6 +165,7 @@ This is a complete list of all the applications the fixer currently supports and
 | PHP Storm | phpstorm | No status |
 | Pomidor | pomidor | No status |
 | Prison Architect | steam_icon_233450 | No status |
+| Pumpa | pumpa | No status |
 | Pycharm | pycharm | No status |
 | pyRenamer | pyrenamer | No status |
 | Python | python | [Status](http://bugs.python.org/issue21096) |
