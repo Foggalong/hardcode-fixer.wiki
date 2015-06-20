@@ -134,6 +134,7 @@ This is a complete list of all the applications the fixer currently supports and
 | MKV Extractor GUI | mkv-extractor-gui | No status |
 | MultiBootUSB | multibootusb | No status |
 | Mundus | mundus | No status |
+| MyTourbook | mytourbook | No status |
 | My Weather Indicator | indicator-weather | No status |
 | My Weather Indicator (extras) | indicator-weather | No status |
 | Natural Selection 2 | steam_icon_4920 | No status |
@@ -222,6 +223,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Viber | viber | No status |
 | Widelands | widelands | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
+| wxFormBuilder | wxformbuilder | No status |
 | wxMaxima | wxmaxima | No status |
 | X-Diagnose | xdiagnose | No status |
 | Xjump | xjump-icon | No status |
