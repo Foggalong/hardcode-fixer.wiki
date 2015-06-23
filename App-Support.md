@@ -13,6 +13,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
 | Armagetron Advanced | armagetronad | No status |
 | Arronax | arronax | No status |
+| ASCII Design | ascii-design | No status | 
 | AstroMenace | astromenace | No status |
 | Bastion | steam_icon_107100 | No status |
 | Beat Hazard | steam_icon_49600 | No status |
@@ -53,6 +54,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Format Junkie | fjt | No status |
 | Fotoxx | fotoxx | No status |
 | FreeCAD | freecad | No status |
+| Free Chart Geany | freechartgeany | No status |
 | FreeCol | freecol | No status |
 | Freedroid RPG | freedroid | No status |
 | Fritzing | fritzing_icon | No status |
@@ -166,8 +168,10 @@ This is a complete list of all the applications the fixer currently supports and
 | PHP Storm | phpstorm | No status |
 | Pomidor | pomidor | No status |
 | Prison Architect | steam_icon_233450 | No status |
+| ProjectLibre | projectlibre | No status |
 | Pumpa | pumpa | No status |
 | Pycharm | pycharm | No status |
+| Pypar 2 | pypar2 | No status |
 | pyRenamer | pyrenamer | No status |
 | Python | python | [Status](http://bugs.python.org/issue21096) |
 | QCAD | qcad_icon | No status |
@@ -176,6 +180,7 @@ This is a complete list of all the applications the fixer currently supports and
 | qPDFview | qpdfview | No status |
 | Qucs | qucs | No status |
 | R | rlogo_icon | No status |
+| Raccoon | raccoon | No status |
 | Reditr | reditr | No status |
 | Remarkable | remarkable | No status |
 | Robomongo | robomongo | No status |
