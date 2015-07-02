@@ -84,6 +84,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GPRename | gprename | Fixed as of 20140325 |
 | GpsPrune | gpsprune | No status |
 | GRASS GIS | grass | No status |
+| Greenfoot | greenfoot | No status |
 | Grisbi | grisbi | No status |
 | Grsync | grsync | No status |
 | Gsopcast | gsopcast | No status |
