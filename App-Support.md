@@ -21,6 +21,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Bibfilex | bibfilex | No status |
 | BitDefender | bitdefender | No status |
 | Blam | blam | No status |
+| BlueJ | bluej | No status |
 | Bygfoot Football Manager | bygfoot | No status |
 | Calendar Indicator | office-calendar | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
@@ -83,6 +84,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GPixPod | GPixPod_icon | No status |
 | GPRename | gprename | Fixed as of 20140325 |
 | GpsPrune | gpsprune | No status |
+| Grace GTK | grace | No status |
 | GRASS GIS | grass | No status |
 | Greenfoot | greenfoot | No status |
 | Grisbi | grisbi | No status |
@@ -200,6 +202,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Slingscold | slingscold | No status |
 | SmartHitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
+| Soap UI | soapui | No status |
 | SportsTracker | sportstracker | No status |
 | Springseed | springseed | No status |
 | SQLiteBrowser | sqlitebrowser | No status |
