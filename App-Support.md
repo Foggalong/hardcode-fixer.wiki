@@ -185,7 +185,7 @@ This is a complete list of all the applications the fixer currently supports and
 | R | rlogo_icon | No status |
 | Raccoon | raccoon | No status |
 | Reditr | reditr | No status |
-| Remarkable | remarkable | No status |
+| Remarkable | remarkable | [Fixed as of 1.61](https://plus.google.com/+JamieMcGowan-dev/posts/5ZAvQcRApPq) |
 | Robomongo | robomongo | No status |
 | RubyMine | rubymine | No status |
 | Scid | scid | No status |
@@ -205,7 +205,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Soap UI | soapui | No status |
 | SportsTracker | sportstracker | No status |
 | Springseed | springseed | No status |
-| SQLiteBrowser | sqlitebrowser | No status |
+| SQLiteBrowser | sqlitebrowser | [Fixed as of 3.4.0](https://github.com/sqlitebrowser/sqlitebrowser/pull/121/files) |
 | Starbound | steam_icon_211820 | No status |
 | Steam Skin Manager | steamskinmanager | No status |
 | Streamtuner 2 | streamtuner2 | No status |
