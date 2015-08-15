@@ -209,7 +209,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Starbound | steam_icon_211820 | No status |
 | Steam Skin Manager | steamskinmanager | No status |
 | Streamtuner 2 | streamtuner2 | No status |
-| SuperTuxKart | supertuxkart | No status |
+| SuperTuxKart | supertuxkart | [Fixed as of 0.9](https://github.com/supertuxkart/stk-code/commit/0fa38161b54cc0b8d614590654fadfb790491dba) |
 | SVG Cleaner | svgcleaner | No status |
 | Syncthing-GTK | syncthing-gtk | No status |
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
@@ -227,7 +227,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Unison | unison | No status |
 | Unison-GTK | unison-gtk | No status |
 | Valentina Studio | vstudio | No status |
-| Variety | variety | Fixed as of  0.5.4 |
+| Variety | variety | [Fixed as of  0.5.4](https://launchpad.net/variety/+milestone/0.5.4) |
 | Warmux | warmux | No status |
 | Viber | viber | No status |
 | Widelands | widelands | No status |
