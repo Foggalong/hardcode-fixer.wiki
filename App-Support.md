@@ -229,8 +229,9 @@ This is a complete list of all the applications the fixer currently supports and
 | Unison-GTK | unison-gtk | No status |
 | Valentina Studio | vstudio | No status |
 | Variety | variety | [Fixed as of  0.5.4](https://launchpad.net/variety/+milestone/0.5.4) |
-| Warmux | warmux | No status |
 | Viber | viber | No status |
+| Visual Studio | visual-studio-code | No status |
+| Warmux | warmux | No status |
 | Widelands | widelands | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | wxFormBuilder | wxformbuilder | No status |
