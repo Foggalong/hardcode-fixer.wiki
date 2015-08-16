@@ -206,6 +206,7 @@ This is a complete list of all the applications the fixer currently supports and
 | SportsTracker | sportstracker | No status |
 | Springseed | springseed | No status |
 | SQLiteBrowser | sqlitebrowser | [Fixed as of 3.4.0](https://github.com/sqlitebrowser/sqlitebrowser/pull/121/files) |
+| SQuirrel SQL | squirrel-sql | No status |
 | Starbound | steam_icon_211820 | No status |
 | Steam Skin Manager | steamskinmanager | No status |
 | Streamtuner 2 | streamtuner2 | No status |
@@ -234,6 +235,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | wxFormBuilder | wxformbuilder | No status |
 | wxMaxima | wxmaxima | No status |
+| wxMEdit | wxmedit | No status |
 | X-Diagnose | xdiagnose | No status |
 | Xjump | xjump-icon | No status |
 | Xmind | xmind | No status |
