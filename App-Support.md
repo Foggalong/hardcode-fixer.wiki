@@ -28,6 +28,7 @@ This is a complete list of all the applications the fixer currently supports and
 | ClipGrab | clipgrab | No status |
 | Codelite | codelite | No status |
 | Conky Manager | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
+| Copy | copy | No status |
 | Crashplan | crashplan | No status |
 | Cura | cura | No status |
 | Cyclograph | cyclograph | No status |
@@ -186,6 +187,8 @@ This is a complete list of all the applications the fixer currently supports and
 | Raccoon | raccoon | No status |
 | Reditr | reditr | No status |
 | Remarkable | remarkable | [Fixed as of 1.61](https://plus.google.com/+JamieMcGowan-dev/posts/5ZAvQcRApPq) |
+| RFB Receitanet | receitanet | No status |
+| RFB Receitanet Ajuda | receitanet-ajuda | No status |
 | Robomongo | robomongo | No status |
 | RubyMine | rubymine | No status |
 | Scid | scid | No status |
@@ -231,8 +234,10 @@ This is a complete list of all the applications the fixer currently supports and
 | Variety | variety | [Fixed as of  0.5.4](https://launchpad.net/variety/+milestone/0.5.4) |
 | Viber | viber | No status |
 | Visual Studio | visual-studio-code | No status |
+| Viva | viva | No status |
 | Warmux | warmux | No status |
 | Widelands | widelands | No status |
+| WinUSB | winusb | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | wxFormBuilder | wxformbuilder | No status |
 | wxMaxima | wxmaxima | No status |
