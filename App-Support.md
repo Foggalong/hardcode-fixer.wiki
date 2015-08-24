@@ -236,6 +236,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Visual Studio | visual-studio-code | No status |
 | Viva | viva | No status |
 | Warmux | warmux | No status |
+| Web Storm | webide | No status |
 | Widelands | widelands | No status |
 | WinUSB | winusb | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
@@ -250,5 +251,3 @@ This is a complete list of all the applications the fixer currently supports and
 | YouTubeDL GUI | youtube-dlg | No status |
 | Zenmap | zenmap | No status |
 | Zenmap (root) | zenmap | No status |
-
-1 - Desura uses user generated launchers so cannot be changed.
