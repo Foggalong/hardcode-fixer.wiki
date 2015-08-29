@@ -95,6 +95,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GTimeLog | gtimelog | No status |
 | Guake | guake | No status |
 | GUVC View | guvcview | No status |
+| gv | gv | No status |
 | Hardinfo | hardinfo | No status |
 | Hipchat | hipchat | No status |
 | Hotline Miami | steam_icon_219150 | No status |
@@ -223,6 +224,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Telegram | telegram | No status |
 | Terra Terminal Emulator | terra | No status |
 | TimeShift | timeshift | Fixed as of 1.4 |
+| Tkabber | tkabber | No status |
 | Tomate | tomate | No status |
 | Tor Browser | tor-browser-en | No status |
 | Touchpad Indicator | touchpad-indicator | No status |
