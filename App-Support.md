@@ -141,6 +141,7 @@ This is a complete list of all the applications the fixer currently supports and
 | MKV Extractor GUI | mkv-extractor-gui | No status |
 | MultiBootUSB | multibootusb | No status |
 | Mundus | mundus | No status |
+| MyNotex | mynotex | No status |
 | MyTourbook | mytourbook | No status |
 | My Weather Indicator | indicator-weather | No status |
 | My Weather Indicator (extras) | indicator-weather | No status |
