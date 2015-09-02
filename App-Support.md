@@ -72,6 +72,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
 | gFTP | gftp | No status |
 | git-cola | git-cola | No status |
+| Gitter | Gitter | No status |
 | Gmsh | gmsh | No status |
 | GNOME Schedule | gnome-schedule | No status |
 | GNOME Split | gnome-split | No status |
@@ -202,6 +203,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Scilab adv CLI | scilab | No status |
 | ScreenRuler | screenruler | No status |
 | Scribus | scribus | No status |
+| ScudCloud | scudcloud | No status |
 | SelekTOR | selektoricon | No status |
 | Shank | steam_icon_6120 | No status |
 | Shank 2 | steam_icon_6130 | No status |
