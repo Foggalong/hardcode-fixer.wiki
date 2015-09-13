@@ -179,6 +179,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Prison Architect | steam_icon_233450 | No status |
 | ProjectLibre | projectlibre | No status |
 | Pumpa | pumpa | No status |
+| Pushbullet Indicator | pushbullet-indicator | No status |
 | Pycharm | pycharm | No status |
 | Pypar 2 | pypar2 | No status |
 | pyRenamer | pyrenamer | No status |
