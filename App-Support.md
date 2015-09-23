@@ -251,7 +251,7 @@ This is a complete list of all the applications the fixer currently supports and
 | WinUSB | winusb | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | wxFormBuilder | wxformbuilder | No status |
-| wxMaxima | wxmaxima | No status |
+| wxMaxima | wxmaxima | [Fixed](http://sourceforge.net/p/wxmaxima/code/ci/cb185daafc9163ca8cd5e51cc3c7f374d652986c/) |
 | wxMEdit | wxmedit | No status |
 | X-Diagnose | xdiagnose | No status |
 | Xjump | xjump-icon | No status |
