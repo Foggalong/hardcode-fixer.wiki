@@ -22,6 +22,7 @@ This is a complete list of all the applications the fixer currently supports and
 | BitDefender | bitdefender | No status |
 | Blam | blam | No status |
 | BlueJ | bluej | No status |
+| Boot Repair | x-boot-repair | No status |
 | Bygfoot Football Manager | bygfoot | No status |
 | Calendar Indicator | office-calendar | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
@@ -82,6 +83,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GNS3 | gns3 | No status |
 | GNUbik | gnubik | No status |
 | GNU Octave | octave | No status |
+| Google Drive | google-drive | No status |
 | GoldenDict | goldendict | No status |
 | Gone Home | steam_icon_232430 | No status |
 | GPixPod | GPixPod_icon | No status |
@@ -115,6 +117,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Klavaro | klavaro | No status |
 | Komodo Edit | komodo | No status |
 | LaTeXDraw | latexdraw | No status |
+| Layout Editor | layout | No status |
 | Left 4 Dead 2 | steam_icon_550 | No status |
 | Left 4 Dead 2 (beta) | steam_icon_223530 | No status |
 | Lightworks | lightworks | No status |
