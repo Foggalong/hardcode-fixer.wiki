@@ -134,6 +134,7 @@ This is a complete list of all the applications the fixer currently supports and
 | MailNag | mailnag | No status |
 | Mandelbulber | mandelbulber | No status |
 | Master PDF Editor | master-pdf-editor | No status |
+| Matlab | matlab | No status |
 | MediaElch | mediaelch | [Status](http://community.kvibes.de/topic/show/mediaelch-icon-launcher) |
 | Mint Audio Tag | audio-tag-tool | No status |
 | Mint Backup | mintbackup | No status |
