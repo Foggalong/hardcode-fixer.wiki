@@ -48,6 +48,7 @@ This is a complete list of all the applications the fixer currently supports and
 | eFax | efax-gtk | No status |
 | Electrum | electrum | No status |
 | Emacs | emacs | No status |
+| Enpass | enpass | No status |
 | FadeIn | fadein | No status |
 | FCEUX | fceux | No status |
 | Fistful of Frags | steam_icon_265630 | No status |
@@ -199,6 +200,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Remarkable | remarkable | [Fixed as of 1.61](https://plus.google.com/+JamieMcGowan-dev/posts/5ZAvQcRApPq) |
 | Reportbug | debian-swirl | No status |
 | Ring GNOME Client | ring | No status |
+| Risk of Rain | steam_icon_248820 | No status |
 | RFB Receitanet | receitanet | No status |
 | RFB Receitanet Ajuda | receitanet-ajuda | No status |
 | Robomongo | robomongo | No status |
