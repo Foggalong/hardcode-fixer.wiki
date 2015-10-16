@@ -62,6 +62,7 @@ This is a complete list of all the applications the fixer currently supports and
 | FreeCol | freecol | No status |
 | Freedroid RPG | freedroid | No status |
 | Fritzing | fritzing_icon | No status |
+| Gambas 3 | gambas3 | No status |
 | Gambit Chess | gambitchess | No status |
 | GanttProject | ganttproject | No status |
 | Garry's Mod | steam_icon_4000 | No status |
