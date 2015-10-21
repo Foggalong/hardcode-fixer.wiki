@@ -48,6 +48,7 @@ This is a complete list of all the applications the fixer currently supports and
 | eFax | efax-gtk | No status |
 | Electrum | electrum | No status |
 | Emacs | emacs | No status |
+| Encrytr | Encryptr | No status |
 | Enpass | enpass | No status |
 | FadeIn | fadein | No status |
 | FCEUX | fceux | No status |
