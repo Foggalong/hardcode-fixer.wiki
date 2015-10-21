@@ -181,6 +181,7 @@ This is a complete list of all the applications the fixer currently supports and
 | pgModeler | pgmodeler | [Status](https://github.com/pgmodeler/pgmodeler/issues/441) |
 | Photoshop CS6 | AdobePhotoshop | No status |
 | PHP Storm | phpstorm | No status |
+| PlayOnLinux | playonlinux | No status |
 | Pomidor | pomidor | No status |
 | Prison Architect | steam_icon_233450 | No status |
 | ProjectLibre | projectlibre | No status |
