@@ -218,6 +218,7 @@ This is a complete list of all the applications the fixer currently supports and
 | SelekTOR | selektoricon | No status |
 | Shank | steam_icon_6120 | No status |
 | Shank 2 | steam_icon_6130 | No status |
+| Schematic Editor | layout.png | schematic |
 | Sid Meier's Civilization V | steam_icon_8930 | No status |
 | Sigram | sigram | No status |
 | Slingscold | slingscold | No status |
