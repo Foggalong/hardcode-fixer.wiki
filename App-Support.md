@@ -120,6 +120,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Intel Graphics Installer | intel-installer | No status |
 | Intellij IDE | idea | [Status](https://youtrack.jetbrains.com/issue/IDEA-122364) |
 | Jitsi | jitsi | No status |
+| Kana Kanji Conversion Preferences | ibus-setup | No status |
 | Kerbal Space Program | steam_icon_220200 | No status |
 | Klavaro | klavaro | No status |
 | Komodo Edit | komodo | No status |
