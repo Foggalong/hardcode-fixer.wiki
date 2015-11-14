@@ -110,6 +110,10 @@ This is a complete list of all the applications the fixer currently supports and
 | HP Lip | hp_logo | No status |
 | HP Printer | printer | [Status](https://bugs.launchpad.net/ubuntu/+source/foo2zjs/+bug/1299552) |
 | HTTraQt | httraqt | No status |
+| IBus Typing Booster Setup | ibus-keyboard | No status |
+| IBus LibZhuyin Setup | ibus-setup | No status |
+| IBus LibPinyin Setup | ibus-pinyin | No status |
+| IBus LibBopomofo Preferences | ibus-bopomofo | No status |
 | I-Nex | i-nex-128 | No status |
 | IDLE | python-idle | No status |
 | Image Magick | imagemagick | No status |
