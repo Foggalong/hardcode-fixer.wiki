@@ -221,6 +221,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Schematic Editor | layout.png | schematic |
 | Sid Meier's Civilization V | steam_icon_8930 | No status |
 | Sigram | sigram | No status |
+| Skype | skype | No status |
 | Slingscold | slingscold | No status |
 | SmartHitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
