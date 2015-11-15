@@ -39,6 +39,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Dogecoin QT | dogecoin | No status |
 | DOS Box | dosbox | No status |
 | Dota 2 | steam_icon_570 | No status |
+| Double Action: Boogaloo | steam_icon_317360 | No status |
 | dreamchess | dreamchess | No status |
 | Dr. Geo | drgeo | No status |
 | Driver Manager | driver-manager | No status |
