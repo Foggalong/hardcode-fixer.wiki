@@ -5,6 +5,7 @@ This is a complete list of all the applications the fixer currently supports and
 | 2048 | 2048 | No status |
 | 8BitMMO | steam_icon_250420 | No status |
 | Aard Dictionary | aarddict | No status |
+| amSynth | amsynth | No status |
 | Android Studio | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
 | Anna - Extended Edition | steam_icon_217690 | No status |
 | Aptik | aptik | Fixed as of 1.4 |
@@ -19,6 +20,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Beat Hazard | steam_icon_49600 | No status |
 | Beat Hazard 2 | steam_icon_49610 | No status |
 | Bibfilex | bibfilex | No status |
+| BioShock Infinite | steam_icon_8870 | No status |
 | BitDefender | bitdefender | No status |
 | Blam | blam | No status |
 | BlueJ | bluej | No status |
@@ -43,6 +45,7 @@ This is a complete list of all the applications the fixer currently supports and
 | dreamchess | dreamchess | No status |
 | Dr. Geo | drgeo | No status |
 | Driver Manager | driver-manager | No status |
+| DupeGuru | dupeguru | No status |
 | Dwarfs!? | steam_icon_35480 | No status |
 | Dwarfs?! - F2P | steam_icon_213650 | No status |
 | easyLife | easylife | No status |
@@ -50,6 +53,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Electrum | electrum | No status |
 | Emacs | emacs | No status |
 | Encrytr | Encryptr | No status |
+| Engauge | engauge-digitizer | No status |
 | Enpass | enpass | No status |
 | FadeIn | fadein | No status |
 | FCEUX | fceux | No status |
@@ -252,6 +256,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Tor Browser | tor-browser-en | No status |
 | Touchpad Indicator | touchpad-indicator | No status |
 | Trelby | trelby | No status |
+| Trine | steam_icon_35700 | No status |
 | TV-MAXE | tvmaxe | No status |
 | UberWriter | uberwriter | No status |
 | Ubuntu Web Browser | webbrowser-app | No status |
