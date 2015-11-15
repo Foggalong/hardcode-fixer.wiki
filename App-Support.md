@@ -145,6 +145,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Lucky Backup (GNOME) | luckybackup | No status |
 | LuxRender | luxrender | No status |
 | MailNag | mailnag | No status |
+| MakeHuman | makehuman | No status |
 | Mandelbulber | mandelbulber | No status |
 | Master PDF Editor | master-pdf-editor | No status |
 | Matlab | matlab | No status |
