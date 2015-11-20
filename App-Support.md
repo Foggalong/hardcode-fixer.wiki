@@ -28,6 +28,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Bygfoot Football Manager | bygfoot | No status |
 | Calendar Indicator | office-calendar | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
+| Cisco Packet Tracer | packettracer | No status |
 | ClipGrab | clipgrab | No status |
 | Codelite | codelite | No status |
 | Conky Manager | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
@@ -63,6 +64,7 @@ This is a complete list of all the applications the fixer currently supports and
 | FMIT | fmit | No status |
 | Format Junkie | fjt | No status |
 | Fotoxx | fotoxx | No status |
+| FoxitReader | foxit-reader | No status |
 | FreeCAD | freecad | No status |
 | Free Chart Geany | freechartgeany | No status |
 | FreeCol | freecol | No status |
@@ -248,6 +250,7 @@ This is a complete list of all the applications the fixer currently supports and
 | SVG Cleaner | svgcleaner | No status |
 | Syncthing-GTK | syncthing-gtk | No status |
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
+| Teamspeak 3 | teamspeak3 | No status |
 | Team Viewer | teamviewer | No status |
 | Telegram | telegram | No status |
 | Terra Terminal Emulator | terra | No status |
