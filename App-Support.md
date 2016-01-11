@@ -3,6 +3,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Application Name | Icon Name | Upstream |
 | :---------------: | :---------------: | :---------------: |
 | 2048 | 2048 | No status |
+| 4Pane | 4Pane | No status |
 | 8BitMMO | steam_icon_250420 | No status |
 | Aard Dictionary | aarddict | No status |
 | amSynth | amsynth | No status |
@@ -91,6 +92,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GNOME Weather | gnome-weather | No status |
 | GNOME Weather (Arch) | gnome-weather | No status |
 | GNS3 | gns3 | No status |
+| Genymotion | genymotion | No status |
 | GNUbik | gnubik | No status |
 | GNU Octave | octave | No status |
 | Google Drive | google-drive | No status |
@@ -126,6 +128,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Image Magick | imagemagick | No status |
 | Intel Graphics Installer | intel-installer | No status |
 | Intellij IDE | idea | [Status](https://youtrack.jetbrains.com/issue/IDEA-122364) |
+| IPython | ipython | No status |
 | Jitsi | jitsi | No status |
 | Kana Kanji Conversion Preferences | ibus-setup | No status |
 | Kerbal Space Program | steam_icon_220200 | No status |
@@ -152,6 +155,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Master PDF Editor | master-pdf-editor | No status |
 | Matlab | matlab | No status |
 | MediaElch | mediaelch | [Status](http://community.kvibes.de/topic/show/mediaelch-icon-launcher) |
+| MidiEditor | midieditor | No status |
 | Mint Audio Tag | audio-tag-tool | No status |
 | Mint Backup | mintbackup | No status |
 | Mint Drivers | driver-manager | No status |
@@ -161,6 +165,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Mint Update Manager | mintUpdate | No status |
 | Mint Upload Manager | mintUpload | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
+| Money Manager Ex | mmex | No status |
 | MultiBootUSB | multibootusb | No status |
 | Mundus | mundus | No status |
 | MyNotex | mynotex | No status |
@@ -219,6 +224,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Risk of Rain | steam_icon_248820 | No status |
 | RFB Receitanet | receitanet | No status |
 | RFB Receitanet Ajuda | receitanet-ajuda | No status |
+| Rocket.Chat | rocketchat | No status |
 | Robomongo | robomongo | No status |
 | RubyMine | rubymine | No status |
 | Scid | scid | No status |
@@ -256,6 +262,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Terra Terminal Emulator | terra | No status |
 | TimeShift | timeshift | Fixed as of 1.4 |
 | Tkabber | tkabber | No status |
+| tkPacman | tkpacman | No status |
 | Tomate | tomate | No status |
 | Tor Browser | tor-browser-en | No status |
 | Touchpad Indicator | touchpad-indicator | No status |
@@ -276,6 +283,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Widelands | widelands | No status |
 | WinUSB | winusb | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
+| Wordpress Desktop Client | wordpress | No status |
 | wxFormBuilder | wxformbuilder | No status |
 | wxMaxima | wxmaxima | [Fixed](http://sourceforge.net/p/wxmaxima/code/ci/cb185daafc9163ca8cd5e51cc3c7f374d652986c/) |
 | wxMEdit | wxmedit | No status |
