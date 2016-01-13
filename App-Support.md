@@ -132,7 +132,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Jitsi | jitsi | No status |
 | Kana Kanji Conversion Preferences | ibus-setup | No status |
 | Kerbal Space Program | steam_icon_220200 | No status |
-| Klavaro | klavaro | No status |
+| Klavaro | klavaro | [Fixed as of v2.01](http://sourceforge.net/p/klavaro/code/8/#diff-23) |
 | Komodo Edit | komodo | No status |
 | LaTeXDraw | latexdraw | No status |
 | Layout Editor | layout | No status |
