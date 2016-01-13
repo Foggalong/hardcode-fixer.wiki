@@ -9,7 +9,7 @@ This is a complete list of all the applications the fixer currently supports and
 | amSynth | amsynth | No status |
 | Android Studio | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
 | Anna - Extended Edition | steam_icon_217690 | No status |
-| Aptik | aptik | Fixed as of 1.4 |
+| Aptik | aptik | [Fixed as of v1.4](https://bazaar.launchpad.net/~teejee2008/apt-toolkit/trunk/revision/27) |
 | APX | apx | No status |
 | Ardour | ardour | No status |
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
