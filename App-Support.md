@@ -99,7 +99,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GoldenDict | goldendict | No status |
 | Gone Home | steam_icon_232430 | No status |
 | GPixPod | GPixPod_icon | No status |
-| GPRename | gprename | Fixed as of 20140325 |
+| GPRename | gprename | [Fixed as of 2014-03-25](http://sourceforge.net/p/gprename/code/216/) |
 | GpsPrune | gpsprune | No status |
 | Grace GTK | grace | No status |
 | GRASS GIS | grass | No status |
@@ -253,7 +253,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Steam Skin Manager | steamskinmanager | No status |
 | Streamtuner 2 | streamtuner2 | No status |
 | SuperTuxKart | supertuxkart | [Fixed as of 0.9](https://github.com/supertuxkart/stk-code/commit/0fa38161b54cc0b8d614590654fadfb790491dba) |
-| SVG Cleaner | svgcleaner | No status |
+| SVG Cleaner | svgcleaner | [Fixed as of 2016-01-13](https://github.com/RazrFalcon/SVGCleaner/pull/26) |
 | Syncthing-GTK | syncthing-gtk | No status |
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
 | Teamspeak 3 | teamspeak3 | No status |
