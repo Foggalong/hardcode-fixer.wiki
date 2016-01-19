@@ -269,6 +269,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Trelby | trelby | No status |
 | Trine | steam_icon_35700 | No status |
 | TV-MAXE | tvmaxe | No status |
+| Typhoon | typhoon | No status |
 | UberWriter | uberwriter | No status |
 | Ubuntu Web Browser | webbrowser-app | No status |
 | Unison | unison | No status |
