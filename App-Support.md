@@ -10,7 +10,7 @@ This is a complete list of all the applications the fixer currently supports and
 | [Android Studio](https://developer.android.com/sdk/index.html) | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
 | [Anna - Extended Edition](http://store.steampowered.com/app/217690/) | steam_icon_217690 | No status |
 | [Aptik](https://code.launchpad.net/~teejee2008/apt-toolkit/trunk) | aptik | [Fixed as of v1.4](https://bazaar.launchpad.net/~teejee2008/apt-toolkit/trunk/revision/27) |
-| APX | apx | No status |
+| [APX](https://github.com/projecthamster/apx) | apx | [Status](https://github.com/projecthamster/apx/issues/8) |
 | [Ardour](http://ardour.org/) | ardour | No status |
 | [Arista](http://transcoder.org/) | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
 | [Armagetron Advanced](http://armagetronad.org/) | armagetronad | [Fixed in v0.4](https://sourceforge.net/p/armagetronad/code/HEAD/tree/armagetronad/branches/0.4/build/debian/armagetronad.desktop) |
@@ -31,8 +31,8 @@ This is a complete list of all the applications the fixer currently supports and
 | Cities in Motion 2 | steam_icon_225420 | No status |
 | Cisco Packet Tracer | packettracer | No status |
 | ClipGrab | clipgrab | No status |
-| Codelite | codelite | No status |
-| Conky Manager | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
+| [Codelite](http://www.codelite.org/) | codelite | [Fixed in v7.1](https://github.com/eranif/codelite/issues/707) |
+| [Conky Manager](https://bugs.launchpad.net/conky-manager) | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
 | Copy | copy | No status |
 | Crashplan | crashplan | No status |
 | Cura | cura | No status |
@@ -52,7 +52,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Dwarfs?! - F2P | steam_icon_213650 | No status |
 | easyLife | easylife | No status |
 | eFax | efax-gtk | No status |
-| Electrum | electrum | No status |
+| [Electrum](https://electrum.org/#home) | electrum | [Fixed](https://github.com/spesmilo/electrum/issues/1111) |
 | Emacs | emacs | No status |
 | Encrytr | Encryptr | No status |
 | Engauge | engauge-digitizer | No status |
@@ -107,7 +107,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Grisbi | grisbi | No status |
 | Grsync | grsync | No status |
 | Gsopcast | gsopcast | No status |
-| GTick | gtick | No status |
+| [GTick](http://www.antcom.de/gtick/) | gtick | [Status](http://lists.gnu.org/archive/html/gtick-devel/2015-03/msg00000.html) |
 | GTimeLog | gtimelog | No status |
 | Guake | guake | No status |
 | GUVC View | guvcview | No status |
@@ -130,11 +130,11 @@ This is a complete list of all the applications the fixer currently supports and
 | Intellij IDE | idea | [Status](https://youtrack.jetbrains.com/issue/IDEA-122364) |
 | IPython | ipython | No status |
 | Itch.io | itch | No status |
-| Jitsi | jitsi | No status |
+| [Jitsi](https://jitsi.org/) | jitsi | [Fixed](https://github.com/jitsi/jitsi/commit/e95441e4d960b6a6f51c5a68a8320066804363cb) |
 | Kana Kanji Conversion Preferences | ibus-setup | No status |
 | Kerbal Space Program | steam_icon_220200 | No status |
 | Klavaro | klavaro | [Fixed as of v2.01](http://sourceforge.net/p/klavaro/code/8/#diff-23) |
-| Komodo Edit | komodo | No status |
+| [Komodo Edit](http://komodoide.com/komodo-edit/) | komodo | [Status](https://github.com/Komodo/KomodoEdit/issues/308) |
 | LaTeXDraw | latexdraw | No status |
 | Layout Editor | layout | No status |
 | Left 4 Dead 2 | steam_icon_550 | No status |
@@ -142,7 +142,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Lightworks | lightworks | No status |
 | Lincity-NG | lincity-ng | No status |
 | Lingot | lingot-icon | No status |
-| Linphone | linphone | No status |
+| [Linphone](https://www.linphone.org/) | linphone | [Fixed](http://www.linphone.org/technical-corner/linphone/downloads) |
 | LinSSID | linssid | No status |
 | Little Inferno | steam_icon_221260 | No status |
 | Ltris | ltris | No status |
@@ -167,7 +167,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Mint Upload Manager | mintUpload | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
 | Money Manager Ex | mmex | No status |
-| MultiBootUSB | multibootusb | No status |
+| [MultiBootUSB](http://multibootusb.org/) | multibootusb | [Fixed](https://github.com/mbusb/multibootusb/issues/17) |
 | Mundus | mundus | No status |
 | MyNotex | mynotex | No status |
 | MyTourbook | mytourbook | No status |
@@ -255,7 +255,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Streamtuner 2 | streamtuner2 | No status |
 | SuperTuxKart | supertuxkart | [Fixed as of 0.9](https://github.com/supertuxkart/stk-code/commit/0fa38161b54cc0b8d614590654fadfb790491dba) |
 | SVG Cleaner | svgcleaner | [Fixed as of 2016-01-13](https://github.com/RazrFalcon/SVGCleaner/pull/26) |
-| Syncthing-GTK | syncthing-gtk | No status |
+| [Syncthing-GTK](https://syncthing.net/) | syncthing-gtk | [Fixed](https://github.com/syncthing/syncthing-gtk/issues/119) |
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
 | Teamspeak 3 | teamspeak3 | No status |
 | Team Viewer | teamviewer | No status |
@@ -287,8 +287,8 @@ This is a complete list of all the applications the fixer currently supports and
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | Wordpress Desktop Client | wordpress | No status |
 | wxFormBuilder | wxformbuilder | No status |
-| wxMaxima | wxmaxima | [Fixed](http://sourceforge.net/p/wxmaxima/code/ci/cb185daafc9163ca8cd5e51cc3c7f374d652986c/) |
-| wxMEdit | wxmedit | No status |
+| [wxMaxima](http://andrejv.github.io/wxmaxima/) | wxmaxima | [Fixed](http://sourceforge.net/p/wxmaxima/code/ci/cb185daafc9163ca8cd5e51cc3c7f374d652986c/) |
+| [wxMEdit](https://wxmedit.github.io/) | wxmedit | [Status](https://github.com/hltj/wxMEdit/issues/120) |
 | X-Diagnose | xdiagnose | No status |
 | Xjump | xjump-icon | No status |
 | Xmind | xmind | No status |
