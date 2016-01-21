@@ -2,16 +2,16 @@ This is a complete list of all the applications the fixer currently supports and
 
 | Application Name | Icon Name | Upstream |
 | :---------------: | :---------------: | :---------------: |
-| 2048 | 2048 | [Status](https://sourceforge.net/p/linuxfreedomfor/feature-requests/2/) |
-| 4Pane | 4Pane | No status |
-| 8BitMMO | steam_icon_250420 | No status |
-| Aard Dictionary | aarddict | No status |
-| amSynth | amsynth | No status |
-| Android Studio | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
-| Anna - Extended Edition | steam_icon_217690 | No status |
-| Aptik | aptik | [Fixed as of v1.4](https://bazaar.launchpad.net/~teejee2008/apt-toolkit/trunk/revision/27) |
+| [2048](http://www.omgubuntu.co.uk/2014/03/install-2048-on-ubuntu-download) | 2048 | [Status](https://sourceforge.net/p/linuxfreedomfor/feature-requests/2/) |
+| [4Pane](http://www.4pane.co.uk/) | 4Pane | [Status](https://sourceforge.net/p/fourpane/bugs/12/) |
+| [8BitMMO](http://www.8bitmmo.net/) | steam_icon_250420 | No status |
+| [Aard Dictionary](http://aarddict.org/1/index.html) | aarddict | [Status](https://github.com/aarddict/desktop/issues/39) |
+| [amSynth](http://amsynth.github.io/) | amsynth | [Status](https://github.com/amsynth/amsynth/issues/13) |
+| [Android Studio](https://developer.android.com/sdk/index.html) | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
+| [Anna - Extended Edition](http://store.steampowered.com/app/217690/) | steam_icon_217690 | No status |
+| [Aptik](https://code.launchpad.net/~teejee2008/apt-toolkit/trunk) | aptik | [Fixed as of v1.4](https://bazaar.launchpad.net/~teejee2008/apt-toolkit/trunk/revision/27) |
 | APX | apx | No status |
-| Ardour | ardour | No status |
+| [Ardour](http://ardour.org/) | ardour | No status |
 | Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
 | Armagetron Advanced | armagetronad | No status |
 | Arronax | arronax | No status |
