@@ -2,7 +2,7 @@ This is a complete list of all the applications the fixer currently supports and
 
 | Application Name | Icon Name | Upstream |
 | :---------------: | :---------------: | :---------------: |
-| 2048 | 2048 | No status |
+| 2048 | 2048 | [Status](https://sourceforge.net/p/linuxfreedomfor/feature-requests/2/) |
 | 4Pane | 4Pane | No status |
 | 8BitMMO | steam_icon_250420 | No status |
 | Aard Dictionary | aarddict | No status |
