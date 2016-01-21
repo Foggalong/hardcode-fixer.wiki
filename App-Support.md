@@ -14,13 +14,13 @@ This is a complete list of all the applications the fixer currently supports and
 | [Ardour](http://ardour.org/) | ardour | No status |
 | [Arista](http://transcoder.org/) | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
 | [Armagetron Advanced](http://armagetronad.org/) | armagetronad | [Fixed in v0.4](https://sourceforge.net/p/armagetronad/code/HEAD/tree/armagetronad/branches/0.4/build/debian/armagetronad.desktop) |
-| Arronax | arronax | No status |
-| ASCII Design | ascii-design | No status | 
-| AstroMenace | astromenace | No status |
+| [Arronax](http://www.florian-diesch.de/software/arronax/) | arronax | [Status](https://bugs.launchpad.net/arronax/+bug/1536723) |
+| [ASCII Design](http://ascii-design.sourceforge.net/) | ascii-design | [Fixed in v1.1.1](https://github.com/Faster3ck/Ascii-Design/commit/583e8833bb74a36fc5a7f3affe419a1056e06e49) | 
+| [AstroMenace](http://www.viewizard.com/) | astromenace | No status |
 | Bastion | steam_icon_107100 | No status |
 | Beat Hazard | steam_icon_49600 | No status |
 | Beat Hazard 2 | steam_icon_49610 | No status |
-| Bibfilex | bibfilex | No status |
+| [Bibfilex](https://sites.google.com/site/bibfilex/) | bibfilex | [Status](https://github.com/maxnd/bibfilex/issues/2) |
 | BioShock Infinite | steam_icon_8870 | No status |
 | BitDefender | bitdefender | No status |
 | Blam | blam | No status |
