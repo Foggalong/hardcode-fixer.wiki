@@ -12,8 +12,8 @@ This is a complete list of all the applications the fixer currently supports and
 | [Aptik](https://code.launchpad.net/~teejee2008/apt-toolkit/trunk) | aptik | [Fixed as of v1.4](https://bazaar.launchpad.net/~teejee2008/apt-toolkit/trunk/revision/27) |
 | APX | apx | No status |
 | [Ardour](http://ardour.org/) | ardour | No status |
-| Arista | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
-| Armagetron Advanced | armagetronad | No status |
+| [Arista](http://transcoder.org/) | arista | [Status](https://github.com/danielgtaylor/arista/issues/164) |
+| [Armagetron Advanced](http://armagetronad.org/) | armagetronad | [Fixed in v0.4](https://sourceforge.net/p/armagetronad/code/HEAD/tree/armagetronad/branches/0.4/build/debian/armagetronad.desktop) |
 | Arronax | arronax | No status |
 | ASCII Design | ascii-design | No status | 
 | AstroMenace | astromenace | No status |
