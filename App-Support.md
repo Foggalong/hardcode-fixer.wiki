@@ -20,7 +20,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Bastion | steam_icon_107100 | No status |
 | Beat Hazard | steam_icon_49600 | No status |
 | Beat Hazard 2 | steam_icon_49610 | No status |
-| [Bibfilex](https://sites.google.com/site/bibfilex/) | bibfilex | [Status](https://github.com/maxnd/bibfilex/issues/2) |
+| [Bibfilex](https://sites.google.com/site/bibfilex/) | bibfilex | [Fixed](https://github.com/maxnd/bibfilex/issues/2) |
 | BioShock Infinite | steam_icon_8870 | No status |
 | BitDefender | bitdefender | No status |
 | Blam | blam | No status |
