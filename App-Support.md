@@ -259,7 +259,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
 | Teamspeak 3 | teamspeak3 | No status |
 | Team Viewer | teamviewer | No status |
-| Telegram | telegram | No status |
+| [Telegram](https://telegram.org/) | telegram | [Fixed](https://github.com/telegramdesktop/tdesktop/pull/1431) |
 | Terra Terminal Emulator | terra | No status |
 | TimeShift | timeshift | Fixed as of 1.4 |
 | Tkabber | tkabber | No status |
