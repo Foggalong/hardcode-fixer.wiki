@@ -3,7 +3,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Application Name | Icon Name | Upstream |
 | :---------------: | :---------------: | :---------------: |
 | [2048](http://www.omgubuntu.co.uk/2014/03/install-2048-on-ubuntu-download) | 2048 | [Status](https://sourceforge.net/p/linuxfreedomfor/feature-requests/2/) |
-| [4Pane](http://www.4pane.co.uk/) | 4Pane | [Status](https://sourceforge.net/p/fourpane/bugs/12/) |
+| [4Pane](http://www.4pane.co.uk/) | 4Pane | [Fixed](https://sourceforge.net/p/fourpane/bugs/12/) |
 | [8BitMMO](http://www.8bitmmo.net/) | steam_icon_250420 | No status |
 | [Aard Dictionary](http://aarddict.org/1/index.html) | aarddict | [Status](https://github.com/aarddict/desktop/issues/39) |
 | [amSynth](http://amsynth.github.io/) | amsynth | [Status](https://github.com/amsynth/amsynth/issues/13) |
