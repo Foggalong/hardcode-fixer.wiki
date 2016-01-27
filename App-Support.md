@@ -24,9 +24,9 @@ This is a complete list of all the applications the fixer currently supports and
 | BioShock Infinite | steam_icon_8870 | No status |
 | BitDefender | bitdefender | No status |
 | Blam | blam | No status |
-| BlueJ | bluej | No status |
+| [BlueJ](http://bluej.org/) | bluej | No status |
 | Boot Repair | x-boot-repair | No status |
-| Bygfoot Football Manager | bygfoot | No status |
+| [Bygfoot Football Manager](http://www.bygfoot.com/new/index.php) | bygfoot | No status |
 | Calendar Indicator | office-calendar | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
 | Cisco Packet Tracer | packettracer | No status |
@@ -290,10 +290,10 @@ This is a complete list of all the applications the fixer currently supports and
 | [wxMaxima](http://andrejv.github.io/wxmaxima/) | wxmaxima | [Fixed](http://sourceforge.net/p/wxmaxima/code/ci/cb185daafc9163ca8cd5e51cc3c7f374d652986c/) |
 | [wxMEdit](https://wxmedit.github.io/) | wxmedit | [Status](https://github.com/hltj/wxMEdit/issues/120) |
 | X-Diagnose | xdiagnose | No status |
-| Xjump | xjump-icon | No status |
-| Xmind | xmind | No status |
-| Xonotic | xonotic | No status |
-| YATE | yate | No status |
-| YouTubeDL GUI | youtube-dlg | No status |
-| Zenmap | zenmap | No status |
-| Zenmap (root) | zenmap | No status |
+| Xjump | xjump-icon | [Fixed in v2.9.3](https://github.com/hugomg/xjump/commit/1d1c98c0bf62a6e970899582862248d0e7321c43) |
+| [Xmind](http://www.xmind.net/) | xmind | No status |
+| [Xonotic](http://xonotic.org/) | xonotic | [Status](https://gitlab.com/xonotic/xonotic/issues/159) |
+| [YATE](https://yate.codeplex.com/) | yate | No status |
+| [YouTubeDL GUI](http://mrs0m30n3.github.io/youtube-dl-gui/) | youtube-dlg | No status |
+| [Zenmap](https://nmap.org/zenmap/) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap-root.desktop) |
+| Zenmap (root) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap.desktop) |
