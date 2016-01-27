@@ -258,7 +258,7 @@ This is a complete list of all the applications the fixer currently supports and
 | [Syncthing-GTK](https://syncthing.net/) | syncthing-gtk | [Fixed](https://github.com/syncthing/syncthing-gtk/issues/119) |
 | Synergy | synergy | [Status](https://github.com/synergy/synergy/issues/3901) |
 | Teamspeak 3 | teamspeak3 | No status |
-| Team Viewer | teamviewer | No status |
+| TeamViewer | teamviewer | No status |
 | [Telegram](https://telegram.org/) | telegram | [Fixed](https://github.com/telegramdesktop/tdesktop/pull/1431) |
 | Terra Terminal Emulator | terra | No status |
 | TimeShift | timeshift | Fixed as of 1.4 |
