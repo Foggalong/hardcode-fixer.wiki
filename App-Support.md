@@ -286,14 +286,14 @@ This is a complete list of all the applications the fixer currently supports and
 | WinUSB | winusb | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
 | Wordpress Desktop Client | wordpress | No status |
-| wxFormBuilder | wxformbuilder | No status |
+| [wxFormBuilder](https://sourceforge.net/projects/wxformbuilder/) | wxformbuilder | No status |
 | [wxMaxima](http://andrejv.github.io/wxmaxima/) | wxmaxima | [Fixed](http://sourceforge.net/p/wxmaxima/code/ci/cb185daafc9163ca8cd5e51cc3c7f374d652986c/) |
 | [wxMEdit](https://wxmedit.github.io/) | wxmedit | [Status](https://github.com/hltj/wxMEdit/issues/120) |
-| X-Diagnose | xdiagnose | No status |
-| Xjump | xjump-icon | [Fixed in v2.9.3](https://github.com/hugomg/xjump/commit/1d1c98c0bf62a6e970899582862248d0e7321c43) |
+| [X-Diagnose](https://launchpad.net/xdiagnose) | xdiagnose | [Status](https://bugs.launchpad.net/xdiagnose/+bug/1379491) |
+| [Xjump](https://github.com/hugomg/xjump) | xjump-icon | [Fixed in v2.9.3](https://github.com/hugomg/xjump/commit/1d1c98c0bf62a6e970899582862248d0e7321c43) |
 | [Xmind](http://www.xmind.net/) | xmind | No status |
 | [Xonotic](http://xonotic.org/) | xonotic | [Status](https://gitlab.com/xonotic/xonotic/issues/159) |
 | [YATE](https://yate.codeplex.com/) | yate | No status |
 | [YouTubeDL GUI](http://mrs0m30n3.github.io/youtube-dl-gui/) | youtube-dlg | No status |
 | [Zenmap](https://nmap.org/zenmap/) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap-root.desktop) |
-| Zenmap (root) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap.desktop) |
+| [Zenmap (root)](https://nmap.org/zenmap) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap.desktop) |
