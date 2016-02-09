@@ -41,6 +41,7 @@ This is a complete list of all the applications the fixer currently supports and
 | diffpdf | diffpdf | No status |
 | Docear | docear | No status |
 | Dogecoin QT | dogecoin | No status |
+| DopeWars | dopewars | No status |
 | DOS Box | dosbox | No status |
 | Dota 2 | steam_icon_570 | No status |
 | Double Action: Boogaloo | steam_icon_317360 | No status |
@@ -201,6 +202,7 @@ This is a complete list of all the applications the fixer currently supports and
 | pgModeler | pgmodeler | [Status](https://github.com/pgmodeler/pgmodeler/issues/441) |
 | Photoshop CS6 | AdobePhotoshop | No status |
 | PHP Storm | phpstorm | No status |
+| Playbox | playbox | No status |
 | PlayOnLinux | playonlinux | No status |
 | Pomidor | pomidor | No status |
 | Prison Architect | steam_icon_233450 | No status |
