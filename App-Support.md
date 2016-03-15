@@ -295,7 +295,7 @@ This is a complete list of all the applications the fixer currently supports and
 | [Xjump](https://github.com/hugomg/xjump) | xjump-icon | [Fixed in v2.9.3](https://github.com/hugomg/xjump/commit/1d1c98c0bf62a6e970899582862248d0e7321c43) |
 | [Xmind](http://www.xmind.net/) | xmind | No status |
 | [Xonotic](http://xonotic.org/) | xonotic | [Status](https://gitlab.com/xonotic/xonotic/issues/159) |
-| [YATE](https://yate.codeplex.com/) | yate | No status |
+| [YATE](https://yate.codeplex.com/) | yate | [Fixed](https://github.com/vir/yate/commit/5abc17061012cccb2e61c3276a34c0aa7b631d4a) |
 | [YouTubeDL GUI](http://mrs0m30n3.github.io/youtube-dl-gui/) | youtube-dlg | No status |
 | [Zenmap](https://nmap.org/zenmap/) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap-root.desktop) |
 | [Zenmap (root)](https://nmap.org/zenmap) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap.desktop) |
