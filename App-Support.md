@@ -67,11 +67,11 @@ This is a complete list of all the applications the fixer currently supports and
 | Format Junkie | fjt | No status |
 | Fotoxx | fotoxx | No status |
 | FoxitReader | foxit-reader | No status |
-| FreeCAD | freecad | No status |
+| [FreeCAD](http://www.freecadweb.org/) | freecad | [Fixed](https://github.com/FreeCAD/FreeCAD/blob/a2ef7f244dd5042e42ede94f56a28843d6451034/package/debian/freecad.desktop) |
 | Free Chart Geany | freechartgeany | No status |
 | FreeCol | freecol | No status |
 | Freedroid RPG | freedroid | No status |
-| Fritzing | fritzing_icon | No status |
+| [Fritzing](http://fritzing.org/home/) | fritzing_icon | [Fixed](https://github.com/fritzing/fritzing-app/blob/2221efa1519e3c387ff875991d74d79b31d79f52/fritzing.desktop) |
 | Gambas 3 | gambas3 | No status |
 | Gambit Chess | gambitchess | No status |
 | GanttProject | ganttproject | No status |
@@ -90,7 +90,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GNOME Schedule | gnome-schedule | No status |
 | GNOME Split | gnome-split | No status |
 | GNOME Wave Cleaner | gwc | No status |
-| GNOME Weather | gnome-weather | No status |
+| [GNOME Weather](https://extensions.gnome.org/extension/613/weather/) | gnome-weather | [Fixed](https://git.gnome.org/browse/gnome-weather/tree/data/org.gnome.Weather.Application.desktop.in) |
 | GNOME Weather (Arch) | gnome-weather | No status |
 | GNS3 | gns3 | No status |
 | Genymotion | genymotion | No status |
@@ -190,8 +190,8 @@ This is a complete list of all the applications the fixer currently supports and
 | oStorybook | ostorybook | No status |
 | PacmanXG | pacmanxg | No status |
 | Paintown | paintown | [Fixed](https://github.com/kazzmir/paintown/pull/5)
-| Pamac (Install) | system-software-install | No status |
-| Pamac (Update) | system-software-update | No status |
+| [Pamac (Install)](https://github.com/manjaro/pamac) | system-software-install | [Fixed](https://github.com/manjaro/pamac/blob/ce20a39e6c2a745c15e684d56bdaf1bd197aef70/data/applications/pamac-install.desktop#L128) |
+| [Pamac (Update)](https://github.com/manjaro/pamac) | system-software-update | [Fixed](https://github.com/manjaro/pamac/blob/ce20a39e6c2a745c15e684d56bdaf1bd197aef70/data/applications/pamac-updater.desktop#L129) |
 | Parano | parano | No status |
 | Pasaffe | pasaffe | No status | 
 | PDFsam | pdfsam | No status |
@@ -232,9 +232,9 @@ This is a complete list of all the applications the fixer currently supports and
 | Robomongo | robomongo | No status |
 | RubyMine | rubymine | No status |
 | Scid | scid | No status |
-| Scilab | scilab | No status |
-| Scilab CLI | scilab | No status |
-| Scilab adv CLI | scilab | No status |
+| [Scilab](http://www.scilab.org/) | scilab | [Fixed](http://gitweb.scilab.org/?p=scilab.git;a=blob;f=scilab/desktop/scilab.desktop;h=decc9654aeab0a27f81da831525eddf275efbb90;hb=HEAD#l11) |
+| [Scilab CLI](http://www.scilab.org/) | scilab | [Fixed](http://gitweb.scilab.org/?p=scilab.git;a=blob;f=scilab/desktop/scilab-cli.desktop;h=6ad88034b0d6c713b071a09652ae5f3fe389ef70;hb=HEAD) |
+| [Scilab adv CLI](http://www.scilab.org/) | scilab | [Fixed](http://gitweb.scilab.org/?p=scilab.git;a=blob;f=scilab/desktop/scilab-adv-cli.desktop;h=895db46f9086cc85d0aabee494c6159b3be4dce2;hb=HEAD)[ |
 | ScreenRuler | screenruler | No status |
 | Scribus | scribus | No status |
 | ScudCloud | scudcloud | No status |
