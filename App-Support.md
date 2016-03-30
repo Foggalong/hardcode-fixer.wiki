@@ -189,6 +189,7 @@ This is a complete list of all the applications the fixer currently supports and
 | OmegaT | omegat | No status |
 | oStorybook | ostorybook | No status |
 | PacmanXG | pacmanxg | No status |
+| Paintown | paintown | [Fixed](https://github.com/kazzmir/paintown/pull/5)
 | Pamac (Install) | system-software-install | No status |
 | Pamac (Update) | system-software-update | No status |
 | Parano | parano | No status |
