@@ -95,7 +95,7 @@ This is a complete list of all the applications the fixer currently supports and
 | GNS3 | gns3 | No status |
 | Genymotion | genymotion | No status |
 | GNUbik | gnubik | No status |
-| GNU Octave | octave | No status |
+| [GNU Octave](https://gnu.org/software/octave/) | octave | [Fixed](http://hg.savannah.gnu.org/hgweb/octave/rev/87fc55416513) |
 | Google Drive | google-drive | No status |
 | GoldenDict | goldendict | No status |
 | Gone Home | steam_icon_232430 | No status |
@@ -105,11 +105,11 @@ This is a complete list of all the applications the fixer currently supports and
 | Grace GTK | grace | No status |
 | GRASS GIS | grass | No status |
 | Greenfoot | greenfoot | No status |
-| Grisbi | grisbi | No status |
+| [Grisbi](http://www.grisbi.org/) | grisbi | [Fixed](https://sourceforge.net/p/grisbi/code/ci/master/tree/share/grisbi.desktop.in) |
 | Grsync | grsync | No status |
 | Gsopcast | gsopcast | No status |
 | [GTick](http://www.antcom.de/gtick/) | gtick | [Status](http://lists.gnu.org/archive/html/gtick-devel/2015-03/msg00000.html) |
-| GTimeLog | gtimelog | No status |
+| [GTimeLog](http://mg.pov.lt/gtimelog/) | gtimelog | [Fixed](https://github.com/gtimelog/gtimelog/blob/db732f2bc8564cc10c818896cbb0a2c682cd1268/gtimelog.desktop#L10) |
 | Guake | guake | No status |
 | GUVC View | guvcview | No status |
 | gv | gv | No status |
@@ -177,7 +177,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Natural Selection 2 | steam_icon_4920 | No status |
 | Netbeans IDE | netbeans | No status |
 | Netflix | netflix-desktop | No status |
-| Ninja IDE | ninja-ide | No status |
+| [Ninja IDE](http://ninja-ide.org/) | ninja-ide | [Fixed](https://github.com/ninja-ide/ninja-ide/blob/b4e057617f032eda40438738a55ed1adcbbc8158/build_files/ninja-ide-git.desktop#L5) |
 | Nitro Tasks | nitrotasks | No status |
 | NotifyOSD | notifyconf | No status |
 | Nsight Eclipse Edition | nsight | No status |
@@ -214,11 +214,11 @@ This is a complete list of all the applications the fixer currently supports and
 | Pypar 2 | pypar2 | No status |
 | pyRenamer | pyrenamer | No status |
 | Python | python | [Status](http://bugs.python.org/issue21096) |
-| QCAD | qcad_icon | No status |
+| [QCAD](http://www.qcad.org/en/) | qcad_icon | [Fixed](https://github.com/qcad/qcad/blob/1916f375a5176da68f41a7c67c91a6dfe7025961/qcad.desktop#L53) |
 | QGifer | qgifer | No status |
 | QLE | logoqle2 | No status |
 | qPDFview | qpdfview | No status |
-| Qucs | qucs | No status |
+| [Qucs](http://qucs.sourceforge.net/) | qucs | [Fixed](https://github.com/Qucs/qucs/blob/989c77243bfd1ee0e78fb9c29384a5b71843f91e/qucs/qucs/qucs.desktop#L11) |
 | R | rlogo_icon | No status |
 | Raccoon | raccoon | No status |
 | Reditr | reditr | No status |
