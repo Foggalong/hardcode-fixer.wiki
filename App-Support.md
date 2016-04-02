@@ -76,7 +76,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Gambit Chess | gambitchess | No status |
 | GanttProject | ganttproject | No status |
 | Garry's Mod | steam_icon_4000 | No status |
-| gCAD3D | gcad3d | No status |
+| [gCAD3D](http://www.gcad3d.org/) | gcad3d | [Fixed](https://github.com/gcad3d/gcad3d/commit/6553e1d4fe845f589ce84e52f1dea83e24783797#diff-b281ad79dae7a5ea700c2ec45fb6a2d2) |
 | Gcolor2 | gcolor2 | [Status](http://sourceforge.net/p/gcolor2/feature-requests/11/) |
 | GDebi | gdebi | No status |
 | Gdiskdump | gdiskdump | No status |
