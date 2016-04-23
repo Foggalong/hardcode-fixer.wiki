@@ -210,7 +210,7 @@ This is a complete list of all the applications the fixer currently supports and
 | ProjectLibre | projectlibre | No status |
 | Pumpa | pumpa | No status |
 | Pushbullet Indicator | pushbullet-indicator | No status |
-| Pomodoro Indicator | pomodoro-indicator | [Status](https://github.com/atareao/pomodoro-indicator/issues/1)
+| Pomodoro Indicator | pomodoro-indicator | [Status](https://github.com/atareao/pomodoro-indicator/issues/3)
 | Pycharm | pycharm | No status |
 | Pypar 2 | pypar2 | No status |
 | pyRenamer | pyrenamer | No status |
