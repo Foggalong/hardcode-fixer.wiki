@@ -225,7 +225,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Reditr | reditr | No status |
 | Remarkable | remarkable | [Fixed as of 1.61](https://plus.google.com/+JamieMcGowan-dev/posts/5ZAvQcRApPq) |
 | Reportbug | debian-swirl | No status |
-| Ring GNOME Client | ring | No status |
+| Ring GNOME Client | ring | [Fixed](https://github.com/savoirfairelinux/ring-client-gnome/commit/5e922d7bf61f5168eb063713f2d7f68f89b6066c) |
 | Risk of Rain | steam_icon_248820 | No status |
 | RFB Receitanet | receitanet | No status |
 | RFB Receitanet Ajuda | receitanet-ajuda | No status |
