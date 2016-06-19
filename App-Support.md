@@ -28,6 +28,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Boot Repair | x-boot-repair | No status |
 | [Bygfoot Football Manager](http://www.bygfoot.com/new/index.php) | bygfoot | No status |
 | Calendar Indicator | office-calendar | No status |
+| Cecilia | cecilia | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
 | Cisco Packet Tracer | packettracer | No status |
 | ClipGrab | clipgrab | No status |
@@ -153,6 +154,7 @@ This is a complete list of all the applications the fixer currently supports and
 | LuxRender | luxrender | No status |
 | MailNag | mailnag | No status |
 | MakeHuman | makehuman | No status |
+| Mancy | mancy | No status |
 | Mandelbulber | mandelbulber | No status |
 | Master PDF Editor | master-pdf-editor | No status |
 | Matlab | matlab | No status |
