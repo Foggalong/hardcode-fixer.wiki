@@ -169,7 +169,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Mint Update Manager | mintUpdate | No status |
 | Mint Upload Manager | mintUpload | No status |
 | MKV Extractor GUI | mkv-extractor-gui | No status |
-| Money Manager Ex | mmex | No status |
+| [Money Manager Ex](http://www.moneymanagerex.org/) | mmex | [Fixed](https://github.com/moneymanagerex/moneymanagerex/pull/872#event-745225304) |
 | [MultiBootUSB](http://multibootusb.org/) | multibootusb | [Fixed](https://github.com/mbusb/multibootusb/issues/17) |
 | Mundus | mundus | No status |
 | MyNotex | mynotex | No status |
