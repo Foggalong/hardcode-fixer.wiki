@@ -6,6 +6,7 @@ This is a complete list of all the applications the fixer currently supports and
 | [4Pane](http://www.4pane.co.uk/) | 4Pane | [Fixed](https://sourceforge.net/p/fourpane/bugs/12/) |
 | [8BitMMO](http://www.8bitmmo.net/) | steam_icon_250420 | No status |
 | [Aard Dictionary](http://aarddict.org/1/index.html) | aarddict | [Status](https://github.com/aarddict/desktop/issues/39) |
+| [Altyo](https://github.com/linvinus/AltYo) | altyo | [Fixed](https://github.com/linvinus/AltYo/pull/58/commits/26b16c6585d8ba5776b053c6585db9573303ef9a)
 | [amSynth](http://amsynth.github.io/) | amsynth | [Status](https://github.com/amsynth/amsynth/issues/13) |
 | [Android Studio](https://developer.android.com/sdk/index.html) | android-studio | [Status](https://code.google.com/p/android/issues/detail?id=67582) |
 | [Anna - Extended Edition](http://store.steampowered.com/app/217690/) | steam_icon_217690 | No status |
@@ -54,6 +55,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Dwarfs?! - F2P | steam_icon_213650 | No status |
 | easyLife | easylife | No status |
 | eFax | efax-gtk | No status |
+| [Eintopf](https://eintopf.io/) | eintopf | [Status](https://github.com/mazehall/eintopf/issues/82) |
 | [Electrum](https://electrum.org/#home) | electrum | [Fixed](https://github.com/spesmilo/electrum/issues/1111) |
 | Emacs | emacs | No status |
 | Encrytr | Encryptr | No status |
@@ -63,6 +65,7 @@ This is a complete list of all the applications the fixer currently supports and
 | FCEUX | fceux | No status |
 | Fistful of Frags | steam_icon_265630 | No status |
 | FileBot | filebot | No status |
+| [FlameRobin](http://flamerobin.org/) | flamerobin | [Fixed](https://github.com/mariuz/flamerobin/commit/d7c55b7dad45534e439e44b6a92a43d5bbe5b5b5)
 | FlightGear Launcher | flightgear | No status |
 | FMIT | fmit | No status |
 | Format Junkie | fjt | No status |
@@ -176,6 +179,7 @@ This is a complete list of all the applications the fixer currently supports and
 | MyTourbook | mytourbook | No status |
 | My Weather Indicator | indicator-weather | No status |
 | My Weather Indicator (extras) | indicator-weather | No status |
+| [Nagstamon](https://nagstamon.ifw-dresden.de/) | Nagstamon | [Fixed](https://github.com/HenriWahl/Nagstamon/pull/265/commits/9b1f961ae7240fa6aeca52b132ecef0f0e696519) |
 | Natural Selection 2 | steam_icon_4920 | No status |
 | Netbeans IDE | netbeans | No status |
 | Netflix | netflix-desktop | No status |
@@ -223,9 +227,12 @@ This is a complete list of all the applications the fixer currently supports and
 | qPDFview | qpdfview | No status |
 | [Qucs](http://qucs.sourceforge.net/) | qucs | [Fixed](https://github.com/Qucs/qucs/blob/989c77243bfd1ee0e78fb9c29384a5b71843f91e/qucs/qucs/qucs.desktop#L11) |
 | R | rlogo_icon | No status |
+| R Commander | rcmdr | No status |
 | Raccoon | raccoon | No status |
+| [Redis Desktop Manager](https://redisdesktop.com/) | redis | [Status](https://github.com/uglide/RedisDesktopManager/issues/3618) |
 | Reditr | reditr | No status |
 | Remarkable | remarkable | [Fixed as of 1.61](https://plus.google.com/+JamieMcGowan-dev/posts/5ZAvQcRApPq) |
+| RemoteBox | remotebox | No status |
 | Reportbug | debian-swirl | No status |
 | Ring GNOME Client | ring | [Fixed](https://github.com/savoirfairelinux/ring-client-gnome/commit/5e922d7bf61f5168eb063713f2d7f68f89b6066c) |
 | Risk of Rain | steam_icon_248820 | No status |
@@ -275,6 +282,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Touchpad Indicator | touchpad-indicator | No status |
 | Trelby | trelby | No status |
 | Trine | steam_icon_35700 | No status |
+| TuxGuitar | tuxguitar | No status |
 | TV-MAXE | tvmaxe | No status |
 | Typhoon | typhoon | No status |
 | UberWriter | uberwriter | No status |
@@ -303,3 +311,5 @@ This is a complete list of all the applications the fixer currently supports and
 | [YouTubeDL GUI](http://mrs0m30n3.github.io/youtube-dl-gui/) | youtube-dlg | No status |
 | [Zenmap](https://nmap.org/zenmap/) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap-root.desktop) |
 | [Zenmap (root)](https://nmap.org/zenmap) | zenmap | [Fixed](https://svn.nmap.org/nmap/zenmap/install_scripts/unix/zenmap.desktop) |
+| [zuluCrypt](https://mhogomchungu.github.io/zuluCrypt/) | zuluCrypt | [Fixed](https://github.com/mhogomchungu/zuluCrypt/pull/37/commits/ab22587889beccf2906feda46c7d753f4f22c09e) |
+| [zuluMount](https://mhogomchungu.github.io/zuluCrypt/) | zuluMount | [Fixed](https://github.com/mhogomchungu/zuluCrypt/pull/37/commits/ab22587889beccf2906feda46c7d753f4f22c09e) |
