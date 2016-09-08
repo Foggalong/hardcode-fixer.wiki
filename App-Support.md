@@ -32,6 +32,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Cecilia | cecilia | No status |
 | Cities in Motion 2 | steam_icon_225420 | No status |
 | Cisco Packet Tracer | packettracer | No status |
+| Clion IDE | clion | No status |
 | ClipGrab | clipgrab | No status |
 | [Codelite](http://www.codelite.org/) | codelite | [Fixed in v7.1](https://github.com/eranif/codelite/issues/707) |
 | [Conky Manager](https://bugs.launchpad.net/conky-manager) | conky-manager | [Fixed in v2.0.3](https://bugs.launchpad.net/conky-manager/+bug/1296810) |
