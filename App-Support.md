@@ -146,10 +146,10 @@ This is a complete list of all the applications the fixer currently supports and
 | Left 4 Dead 2 | steam_icon_550 | No status |
 | Left 4 Dead 2 (beta) | steam_icon_223530 | No status |
 | Lightworks | lightworks | No status |
-| Lincity-NG | lincity-ng | No status |
-| Lingot | lingot-icon | No status |
+| [Lincity-NG](https://github.com/lincity-ng) | lincity-ng | No status |
+| Lingot | lingot-icon | [Fixed](https://github.com/lincity-ng/lincity-ng/commit/2393b37733c233403d9e95060496bef981f5e2da) |
 | [Linphone](https://www.linphone.org/) | linphone | [Fixed](http://www.linphone.org/technical-corner/linphone/downloads) |
-| LinSSID | linssid | No status |
+| [LinSSID](https://sourceforge.net/p/linssid) | linssid | [Status](https://sourceforge.net/p/linssid/discussion/bugs/thread/0d96d9f6/) |
 | Little Inferno | steam_icon_221260 | No status |
 | Ltris | ltris | No status |
 | Lucky Backup | luckybackup | No status |
@@ -206,7 +206,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Penumbra: Black Plague | steam_icon_22120 | No status |
 | Penumbra: Overture | steam_icon_22180 | No status |
 | Penumbra: Requiem | steam_icon_22140 | No status |
-| pgAdmin3 | pgAdmin3 | No status |
+| [pgAdmin3](https://pgadmin.org/) | pgAdmin3 | [Wont Fix](https://github.com/Foggalong/hardcode-fixer/issues/221#issuecomment-269687942) |
 | pgModeler | pgmodeler | [Status](https://github.com/pgmodeler/pgmodeler/issues/441) |
 | Photoshop CS6 | AdobePhotoshop | No status |
 | PHP Storm | phpstorm | No status |
