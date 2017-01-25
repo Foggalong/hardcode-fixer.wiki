@@ -42,6 +42,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Cyclograph | cyclograph | No status |
 | Desura | desura | No status |
 | diffpdf | diffpdf | No status |
+| Discord Canary | discord-canary | No status |
 | Docear | docear | No status |
 | Dogecoin QT | dogecoin | No status |
 | DopeWars | dopewars | No status |
@@ -115,6 +116,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Gsopcast | gsopcast | No status |
 | [GTick](http://www.antcom.de/gtick/) | gtick | [Status](http://lists.gnu.org/archive/html/gtick-devel/2015-03/msg00000.html) |
 | [GTimeLog](http://mg.pov.lt/gtimelog/) | gtimelog | [Fixed](https://github.com/gtimelog/gtimelog/blob/db732f2bc8564cc10c818896cbb0a2c682cd1268/gtimelog.desktop#L10) |
+| gtk-recordMyDesktop | gtk-recordmydesktop | No status |
 | Guake | guake | No status |
 | GUVC View | guvcview | No status |
 | gv | gv | No status |
