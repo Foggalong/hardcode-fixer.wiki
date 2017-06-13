@@ -63,6 +63,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Encrytr | Encryptr | No status |
 | Engauge | engauge-digitizer | No status |
 | Enpass | enpass | No status |
+| Etcher | etcher | No status |
 | FadeIn | fadein | No status |
 | FCEUX | fceux | No status |
 | Fistful of Frags | steam_icon_265630 | No status |
@@ -216,6 +217,7 @@ This is a complete list of all the applications the fixer currently supports and
 | PlayOnLinux | playonlinux | No status |
 | Pomidor | pomidor | No status |
 | Prison Architect | steam_icon_233450 | No status |
+| Privilege | gksu | No status |
 | ProjectLibre | projectlibre | No status |
 | Pumpa | pumpa | No status |
 | Pushbullet Indicator | pushbullet-indicator | No status |
