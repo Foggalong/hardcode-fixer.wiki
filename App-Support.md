@@ -125,8 +125,11 @@ This is a complete list of all the applications the fixer currently supports and
 | Hipchat | hipchat | No status |
 | Hotline Miami | steam_icon_219150 | No status |
 | HotShots | hotshots | No status |
+| HP Fax address book | hp_logo | No status |
 | HP Lip | hp_logo | No status |
 | HP Printer | printer | [Status](https://bugs.launchpad.net/ubuntu/+source/foo2zjs/+bug/1299552) |
+| HPLIP Fax Utility | hp_logo | No status |
+| HPLIP Toolbox | hp_logo | No status |
 | HTTraQt | httraqt | No status |
 | IBus Typing Booster Setup | ibus-keyboard | No status |
 | IBus LibZhuyin Setup | ibus-setup | No status |
