@@ -103,6 +103,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Genymotion | genymotion | No status |
 | GNUbik | gnubik | No status |
 | [GNU Octave](https://gnu.org/software/octave/) | octave | [Fixed](http://hg.savannah.gnu.org/hgweb/octave/rev/87fc55416513) |
+| Golang | golang | No status |
 | Google Drive | google-drive | No status |
 | GoldenDict | goldendict | No status |
 | Gone Home | steam_icon_232430 | No status |
