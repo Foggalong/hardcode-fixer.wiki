@@ -91,6 +91,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Gens GS | gensgs | No status |
 | GeSpeaker | gespeaker | [Status](https://github.com/muflone/gespeaker/issues/49) |
 | gFTP | gftp | No status |
+| Gigolo | gigolo | No status |
 | git-cola | git-cola | No status |
 | Gitter | Gitter | No status |
 | Gmsh | gmsh | No status |
