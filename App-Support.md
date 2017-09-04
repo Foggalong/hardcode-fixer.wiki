@@ -170,6 +170,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Mandelbulber | mandelbulber | No status |
 | Master PDF Editor | master-pdf-editor | No status |
 | Matlab | matlab | No status |
+| Maya 2017 | maya | No status |
 | MediaElch | mediaelch | [Status](http://community.kvibes.de/topic/show/mediaelch-icon-launcher) |
 | MidiEditor | midieditor | No status |
 | Mint Audio Tag | audio-tag-tool | No status |
