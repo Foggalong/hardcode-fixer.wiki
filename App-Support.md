@@ -218,7 +218,7 @@ This is a complete list of all the applications the fixer currently supports and
 | [pgAdmin3](https://pgadmin.org/) | pgAdmin3 | [Wont Fix](https://github.com/Foggalong/hardcode-fixer/issues/221#issuecomment-269687942) |
 | pgModeler | pgmodeler | [Status](https://github.com/pgmodeler/pgmodeler/issues/441) |
 | Photoshop CS6 | AdobePhotoshop | No status |
-| PHP Storm | phpstorm | No status |
+| PHP Storm | phpstorm | [Status](https://youtrack.jetbrains.com/issue/IDEA-136457) |
 | Playbox | playbox | No status |
 | PlayOnLinux | playonlinux | No status |
 | Pomidor | pomidor | No status |
@@ -251,7 +251,7 @@ This is a complete list of all the applications the fixer currently supports and
 | RFB Receitanet Ajuda | receitanet-ajuda | No status |
 | Rocket.Chat | rocketchat | No status |
 | Robomongo | robomongo | No status |
-| RubyMine | rubymine | No status |
+| RubyMine | rubymine | [Status](https://youtrack.jetbrains.com/issue/IDEA-136457) |
 | Scid | scid | No status |
 | [Scilab](http://www.scilab.org/) | scilab | [Fixed](http://gitweb.scilab.org/?p=scilab.git;a=blob;f=scilab/desktop/scilab.desktop;h=decc9654aeab0a27f81da831525eddf275efbb90;hb=HEAD#l11) |
 | [Scilab CLI](http://www.scilab.org/) | scilab | [Fixed](http://gitweb.scilab.org/?p=scilab.git;a=blob;f=scilab/desktop/scilab-cli.desktop;h=6ad88034b0d6c713b071a09652ae5f3fe389ef70;hb=HEAD) |
@@ -306,7 +306,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Visual Studio | visual-studio-code | No status |
 | Viva | viva | No status |
 | Warmux | warmux | No status |
-| Web Storm | webide | No status |
+| Web Storm | webide | [Status](https://youtrack.jetbrains.com/issue/IDEA-136457) |
 | Widelands | widelands | No status |
 | WinUSB | winusb | No status |
 | Wireframe Sketcher | wireframe-sketcher | No status |
