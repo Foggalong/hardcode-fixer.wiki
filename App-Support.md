@@ -267,7 +267,7 @@ This is a complete list of all the applications the fixer currently supports and
 | Sigram | sigram | No status |
 | Skype | skype | No status |
 | Slingscold | slingscold | No status |
-| SmartHitHG | smartgithg | No status |
+| SmartGitHG | smartgithg | No status |
 | Snapshot | steam_icon_204220 | No status |
 | Soap UI | soapui | No status |
 | SportsTracker | sportstracker | No status |
